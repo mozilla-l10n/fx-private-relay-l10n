@@ -198,9 +198,8 @@ relay-email-forwarded-from-html = Preposlané z <a href="{ $url }" { $attrs }>{ 
 #   $number (number) - the number of email trackers removed
 relay-email-trackers-removed =
     { $number ->
-        [one] 1 sledovací prvok odstránený
-        [few] { $number } sledovacie prvky odstránené
-        [many] { $number } sledovacích prvkov odstránených
+        [one] { $number } sledovací prvok odstránený
+        [few] { $number } sledovacích prvky odstránené
        *[other] { $number } sledovacích prvkov odstránených
     }
 
