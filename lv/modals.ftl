@@ -5,7 +5,10 @@
 
 ## Modal for generating a custom mask
 
-modal-delete-warning-upgrade-2 = Ja izmantojat šo epasta masku, lai pieteiktos jums svarīgās vietnēs, pirms šīs dzēšanas jums vajadzētu atjaunināt savu pieteikšanās informāciju ar citu epasta adresi.
+modal-delete-warning-upgrade-2 =
+    Ja izmanto šo e-pasta aizsegu, lai pieteiktos sev būtiskās vietnēs,
+    pirms tā izdzēšanas vajadzētu atjaunināt savu pieteikšanās vienumu ar citu e-pasta adresi.
 modal-delete-domain-address-warning-upgrade-2 =
-    Ja izmantojat šo masku, lai pieteiktos jums svarīgās vietnēs, pirms šīs maskas dzēšanas jums vajadzētu atjaunināt savu pieteikšanās informāciju ar citu epasta adresi.
-    Ja atkārtoti izveidojat dzēstu masku, uz sākotnējo masku nosūtītie epasti joprojām tiks pārsūtīti.
+    Ja izmanto šo aizsegu, lai pieteiktos sev būtiskās vietnēs,
+    pirms tā izdzēšanas vajadzētu atjaunināt savu pieteikšanās vienumu ar citu e-pasta adresi.
+    Ja atkārtoti izveido izdzēstu aizsegu, uz sākotnējo aizsegu nosūtītie e-pasta ziņojumi joprojām tiks pārsūtīti.
