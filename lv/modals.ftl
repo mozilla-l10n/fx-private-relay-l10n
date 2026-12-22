@@ -5,6 +5,7 @@
 
 ## Modal for generating a custom mask
 
+popover-custom-alias-explainer-promotional-block-checkbox-label = Sākt aizturēt reklāmas un piedāvājumus saturošus e-pasta ziņojumus
 modal-delete-warning-upgrade-2 =
     Ja izmanto šo e-pasta aizsegu, lai pieteiktos sev būtiskās vietnēs,
     pirms tā izdzēšanas vajadzētu atjaunināt savu pieteikšanās vienumu ar citu e-pasta adresi.
