@@ -55,3 +55,37 @@ faq-question-mozmail-answer-2 = Mēs veicām pāreju no “relay.firefox.com” 
 faq-question-attachments-question = Vai { -brand-name-firefox-relay } pārsūtīs epastus ar pielikumiem?
 faq-question-attachments-answer-v2 = Tagad mēs atbalstām pielikumu pārsūtīšanu. Tomēr epasta pārsūtīšanai, izmantojot { -brand-name-relay }, ir ierobežojums { email-size-limit }. Epasti, kas lielāki par { email-size-limit }, netiks pārsūtīti.
 faq-question-unsubscribe-domain-question-2 = Kas notiek ar manu pielāgoto apakšdomēnu, ja es atceļu { -brand-name-relay-premium } abonementu?
+#   $mask_limit (number) - Number of free email masks allowed
+faq-question-unsubscribe-domain-answer-3 = Ja pārejat no { -brand-name-relay-premium } uz zemāku līmeni, jūs joprojām saņemsiet epastus, kas pārsūtīti, izmantojot jūsu pielāgotās epasta maskas, taču vairs nevarēsiet izveidot jaunas maskas, izmantojot šo apakšdomēnu. Ja jums kopā ir vairāk nekā { $mask_limit } masku, jūs vairs nevarēsiet izveidot jaunas. Jūs arī zaudēsiet iespēju atbildēt uz pārsūtītajiem ziņojumiem. Varat atkārtoti abonēt { -brand-name-relay-premium } un atgūt piekļuvi šīm funkcijām.
+faq-question-8-question = Kādus datus apkopo { -brand-name-firefox-relay }?
+# Variables:
+#   $url (url) - https://www.mozilla.org/privacy/firefox-relay/
+#   $attrs (string) - specific attributes added to external links
+faq-question-8-answer-3-html = { -brand-name-firefox-relay } apkopo informāciju par tīmekļa vietnēm, kurās esat izmantojis savas e-pasta maskas, un apzīmē jūsu maskas ar šīm tīmekļa vietnēm, lai jūs tās varētu viegli identificēt. Jūs varat atteikties no šīs funkcijas savā iestatījumu lapā sadaļā “Privātums”. Taču, lūdzu, ņemiet vērā, ka, izslēdzot šo iestatījumu, jūs nevarēsiet redzēt, kur esat izmantojis katru masku, un jūsu kontu nosaukumi vairs netiks sinhronizēti starp ierīcēm. Vairāk par datiem, ko { -brand-name-firefox-relay } apkopo, varat uzzināt mūsu <a href="{ $url }" { $attrs }>Paziņojumā par konfidencialitāti</a>.
+faq-question-email-storage-question = Vai { -brand-name-relay } saglabā manus epastus?
+faq-question-email-storage-answer = Retos gadījumos, kad pakalpojums nedarbojas, mēs varam īslaicīgi uzglabāt jūsu epastus, līdz varēsim tos nosūtīt. Mēs nekad neuzglabāsim jūsu epastus ilgāk par trim dienām.
+faq-question-acceptable-use-question = Kādi ir pieņemami { -brand-name-relay } lietojumi?
+#   $url (url) - link to Mozilla's Acceptable Use Policy, i.e. https://www.mozilla.org/about/legal/acceptable-use/
+#   $attrs (string) - specific attributes added to external links
+faq-question-acceptable-use-answer-a-html = { -brand-name-firefox-relay } ir tādi paši <a href="{ $url }" { $attrs }>lietošanas noteikumi kā visiem { -brand-name-mozilla } produktiem</a>. Mums ir nulles tolerances politika attiecībā uz { -brand-name-relay } izmantošanu ļaunprātīgiem mērķiem, piemēram, surogātpasta sūtīšanai, kā rezultātā tiek slēgts lietotāja konts. Mēs veicam pasākumus, lai nepieļautu, ka lietotāji pārkāpj mūsu noteikumus, veicot šādas darbības:
+# Deprecated
+faq-question-acceptable-use-answer-measure-account = Nepieciešams { -brand-name-firefox-account(capitalization: "uppercase") } ar verificētu epasta adresi
+faq-question-acceptable-use-answer-measure-account-v2 = Nepieciešams konts ar verificētu epasta adresi
+faq-question-acceptable-use-answer-measure-unlimited-payment-3 = Lietotājam ir jāmaksā par vairāk nekā { $mask_limit } masku izveidi
+faq-question-acceptable-use-answer-measure-rate-limit-2 = Ātruma ierobežojums masku skaitam, ko var ģenerēt vienā dienā
+#   $url (url) - link to the Terms of Service, i.e. https://www.mozilla.org/about/legal/terms/firefox-relay/
+#   $attrs (string) - specific attributes added to external links
+faq-question-acceptable-use-answer-b-html = Lūdzu, skatiet mūsu <a href="{ $url }" { $attrs }>pakalpojumu sniegšanas noteikumus</a>, lai iegūtu plašāku informāciju.
+faq-question-promotional-email-blocking-question = Kas ir reklāmas epasta bloķēšana?
+faq-question-promotional-email-blocking-answer = { -brand-name-relay-premium } abonenti var iespējot reklāmas e-pasta bloķēšanu. Šī funkcija pārsūtīs jums svarīgus epastus, piemēram, kvītis, paroles atiestatīšanas ziņojumus un apstiprinājumus, vienlaikus bloķējot mārketinga ziņojumus. Pastāv neliels risks, ka svarīgs ziņojums joprojām var tikt bloķēts, tāpēc iesakām neizmantot šo funkciju ļoti svarīgās vietās, piemēram, bankā. Ja epasts ir bloķēts, to nevar atgūt.
+faq-question-detect-promotional-question = Kā { -brand-name-relay } nosaka, vai epasts ir reklāmas epasts vai nē?
+faq-question-detect-promotional-answer = Daudzi epasti tiek nosūtīti ar “galvenes” metadatiem, lai norādītu, ka tie ir no sarakstos balstītiem automatizētiem rīkiem. { -brand-name-firefox-relay } nosaka šos galvenes datus, lai varētu bloķēt šos epastus.
+faq-question-disable-trackerremoval-question = Vai es varu pārtraukt epasta izsekotāju noņemšanu?
+faq-question-disable-trackerremoval-answer = Jā. Ja rodas problēmas ar bojātiem epasta ziņojumiem vai vēlaties pārtraukt izsekotāju noņemšanu, varat atspējot šo funkciju iestatījumos.
+faq-question-bulk-trackerremoval-question = Vai es varu noņemt izsekotājus tikai dažām manām epasta maskām?
+faq-question-bulk-trackerremoval-answer = Izsekotāja noņemšanu var ieslēgt tikai konta līmenī — tas noņem izsekotājus vai nu no visiem jūsu epastiem, vai arī no neviena no tiem.
+faq-question-trackerremoval-breakage-question = Kāpēc mani epasti izskatās bojāti?
+faq-question-trackerremoval-breakage-answer-2 = Dažreiz izsekotāju noņemšana var izraisīt epasta ziņojuma sabojāšanos, jo izsekotāji bieži atrodas attēlos un saitēs. Kad izsekotājs ir noņemts, epasts izskatās tā, it kā tas būtu nepareizi formatēts, jo trūkst attēlu. To nevar labot epastiem, ko jau esat saņēmis. Ja tas neļauj pareizi lasīt epastus, izslēdziet izsekotāja noņemšanu.
+faq-question-define-tracker-question = Kas ir epasta izsekotāji?
+faq-question-define-tracker-answer-partone = Epasta izsekošana ir izplatīts uzraudzības un reklāmas rīks, kas ir pārņēmis daudzas iesūtnes. Šos izsekotājus var izmantot, lai labāk izprastu jūsu tiešsaistes uzvedību, intereses un epasta aktivitātes.
+faq-question-define-tracker-answer-parttwo = Uzņēmums vai organizācija ieguls izsekotāju jums nosūtītajos epastos, parasti paslēptu attēlā vai saitē. Atverot epastu, izsekotāja kods nosūta datus atpakaļ uzņēmumam.
