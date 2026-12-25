@@ -28,14 +28,14 @@ faq-question-missing-emails-answer-reason-delay = { -brand-name-relay } ziņojum
 faq-question-missing-emails-answer-support-site-html = Ja rodas kāda no šīm problēmām, lūdzu, <a href="{ $url }" { $attrs }>apmeklējiet mūsu atbalsta vietni</a>.
 faq-question-use-cases-question-2 = Kad man vajadzētu lietot { -brand-name-relay } epasta aizsegu?
 faq-question-use-cases-answer-part1-2 = Jūs varat izmantot { -brand-name-relay } epasta aizsegus lielākajā daļā vietu, kur izmantotu savu parasto epasta adresi. Mēs iesakām tās izmantot, reģistrējoties mārketinga/informatīviem epastiem, kuros, iespējams, vēlēsities kontrolēt, vai nākotnē saņemsiet epastus.
-faq-question-use-cases-answer-part2-2 = Mēs neiesakām lietot maskas, ja nepieciešama identitātes pārbaude, vai ļoti svarīgiem epastiem vai tiem, kuriem jāsaņem pielikumi. Piemēram, jūs vēlēsities kopīgot savu patieso epasta adresi ar savu banku, ārstu un advokātu, kā arī saņemot koncertu vai aviobiļešu iekāpšanas kartes.
+faq-question-use-cases-answer-part2-2 = Neiesakām izmantot aizsegus, ja nepieciešams apstiprināt jūsu identitāti, kā arī ļoti svarīgai epasta sarakstei vai gadījumos, kad noteikti jāsaņem pielikumi. Piemēram, savu īsto epasta adresi ieteicams norādīt bankai, ārstam un advokātam, kā arī izmantojot to koncerta biļešu vai lidojuma iekāpšanas karšu saņemšanai.
 faq-question-2-question-2 = Kāpēc vietne nepieņem manu { -brand-name-relay } epasta masku?
 # Variables:
 #   $url (url) - https://addons.mozilla.org/firefox/addon/private-relay/
 #   $attrs (string) - specific attributes added to external links
 faq-question-2-answer-v4 = Dažas vietnes var nepieņemt epasta adreses, kas ietver apakšdomēnu (@subdomain.mozmail.com), un citas ir pārtraukušas pieņemt visas adreses, izņemot tās, kas ir no Gmail, Hotmail vai Yahoo kontiem.
 faq-question-1-question = Kā ar mēstulēm?
-faq-question-1-answer-a-2 = Lai gan { -brand-name-relay } nefiltrē surogātpastu, mūsu epasta partneris Amazon SES bloķē surogātpastu un ļaunprogrammatūru. Ja { -brand-name-relay } pārsūta nevēlamus ziņojumus, varat atjaunināt { -brand-name-relay } iestatījumus, lai bloķētu ziņojumus no maskas, kas tos pārsūta.
+faq-question-1-answer-a-2 = Lai gan { -brand-name-relay } nefiltrē surogātpastu, mūsu epasta partneris Amazon SES bloķē surogātpastu un ļaunprogrammatūru. Ja { -brand-name-relay } pārsūta jums nevēlamus ziņojumus, { -brand-name-relay } iestatījumos varat bloķēt ziņojumus no aizsega, kas tos pārsūta.
 # Variables:
 #   $url (url) - https://addons.mozilla.org/firefox/addon/private-relay/
 #   $attrs (string) - specific attributes added to external links
@@ -47,11 +47,11 @@ faq-question-4-answer-v4 = { -brand-name-relay-premium } lietotāji var atbildē
 faq-question-subdomain-characters-question = Kādas rakstzīmes varu izmantot, lai izveidotu apakšdomēnu?
 faq-question-subdomain-characters-answer-v2 = Apakšdomēna izveidei var izmantot tikai mazos angļu valodas burtus, ciparus un defises.
 faq-question-browser-support-question = Vai varu izmantot { -brand-name-relay } citos pārlūkos vai savā mobilajā ierīcē?
-faq-question-browser-support-answer-2 = Jā, jūs varat ģenerēt { -brand-name-relay } maskas citos pārlūkos vai mobilajās ierīcēs, vienkārši piesakoties savā { -brand-name-relay } informācijas panelī.
+faq-question-browser-support-answer-2 = Jā, varat izveidot { -brand-name-relay } aizsegus arī citās pārlūkos vai mobilajās ierīcēs, vienkārši piesakoties savā { -brand-name-relay } informācijas panelī.
 faq-question-longevity-question = Kas notiek, ja Mozilla izslēdz { -brand-name-firefox-relay } pakalpojumu?
-faq-question-longevity-answer-2 = Mēs jūs iepriekš informēsim, ka jums ir jāmaina visu to kontu epasta adreses, kuros tiek izmantotas { -brand-name-relay } epasta maskas.
-faq-question-mozmail-question-2 = Kāpēc manas epasta maskas sāka izmantot domēnu “mozmail.com”?
-faq-question-mozmail-answer-2 = Mēs veicām pāreju no “relay.firefox.com” uz “mozmail.com”, lai būtu iespējams iegūt pielāgotu epasta apakšdomēnu, piemēram, mask@yourdomain.mozmail.com. Pielāgoti epasta apakšdomēni, kas ir pieejami { -brand-name-relay-premium } abonentiem, ļauj ģenerēt vieglāk iegaumējamas epasta maskas.
+faq-question-longevity-answer-2 = Mēs jūs iepriekš informēsim, ka jums ir jāmaina visu to kontu epasta adreses, kuros tiek izmantotas { -brand-name-relay } epasta aizsegs.
+faq-question-mozmail-question-2 = Kāpēc maniem epasta aizsegiem sāka izmantot domēnu “mozmail.com?”
+faq-question-mozmail-answer-2 = Mēs pārgājām no “relay.firefox.com” uz “mozmail.com”, lai varētu piedāvāt pielāgotus epasta apakšdomēnus, piemēram, mask@yourdomain.mozmail.com. { -brand-name-relay-premium } abonenti var izmantot pielāgotus epasta apakšdomēnus, lai izveidotu vieglāk iegaumējamus epasta aizsegus.
 faq-question-attachments-question = Vai { -brand-name-firefox-relay } pārsūtīs epastus ar pielikumiem?
 faq-question-attachments-answer-v2 = Tagad mēs atbalstām pielikumu pārsūtīšanu. Tomēr epasta pārsūtīšanai, izmantojot { -brand-name-relay }, ir ierobežojums { email-size-limit }. Epasti, kas lielāki par { email-size-limit }, netiks pārsūtīti.
 faq-question-unsubscribe-domain-question-2 = Kas notiek ar manu pielāgoto apakšdomēnu, ja es atceļu { -brand-name-relay-premium } abonementu?
