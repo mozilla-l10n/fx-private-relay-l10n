@@ -68,7 +68,7 @@ modal-email-domain-register = Reģistrēties
 # Variables:
 #   $custom_domain_full (string) - This is the full custom domain mask the user wants to use for custom domain-based relay addresses. E.g. @customdomain.mozmail.com is now your unique email domain!
 modal-email-domain-success-subheadline = <p>{ $custom_domain_full }</p> tagad ir Tavs { -brand-name-relay } e-pasta domēns!
-modal-email-domain-success-headline-on-the-go = Izmantojiet šo, lai ģenerētu jaunas { -brand-name-relay } maskas garāmejot
+modal-email-domain-success-headline-on-the-go = Izmantojiet šo, lai ģenerētu jaunus { -brand-name-relay } aizsegus vienā mirklī
 modal-email-domain-success-body-on-the-go = Lai izveidotu jaunu masku, nav jāpiesakās pakalpojumā { -brand-name-relay }.
 modal-email-domain-success-headline-any-word = Izveidojiet neierobežotu skaitu masku, pievienojot jebkuru vārdu vai frāzi
 # Variables:
