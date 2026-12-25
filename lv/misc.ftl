@@ -20,13 +20,13 @@ error-premium-check-subdomain = Lai pārbaudītu apakšdomēnu, jums jābūt pre
 #   $unavailable_subdomain (url) - User-set subdomain that is not allowed
 error-subdomain-not-available-2 = Apakšdomēns @{ $unavailable_subdomain } nav pieejams. Lūdzu, mēģiniet citu.
 error-settings-update = Atjauninot iestatījumus, radās kļūda. Lūdzu, mēģiniet vēlreiz.
-error-mask-create-failed = Masku nevarēja izveidot. Lūdzu, mēģiniet vēlreiz.
+error-mask-create-failed = Aizsegu nevarēja izveidot. Lūdzu, mēģiniet vēlreiz.
 # This currently appears when a mask label could not be updated,
 # but in the future it might also appear if other mask data could not be changed.
-error-mask-update-failed = Maskas datus nevarēja atjaunināt. Lūdzu, mēģiniet vēlreiz.
+error-mask-update-failed = Aizsega datus nevarēja atjaunināt. Lūdzu, mēģiniet vēlreiz.
 # Variables:
 #   $mask (string) - The email mask (e.g. abcdef@mozmail.com) that the user tried to delete
-error-mask-delete-failed = Masku { $mask } nevarēja izdzēst. Lūdzu, mēģiniet vēlreiz.
+error-mask-delete-failed = Aizsegu { $mask } nevarēja izdzēst. Lūdzu, mēģiniet vēlreiz.
 error-general = Kaut kas nogāja greizi. Lūdzu, mēģiniet vēlreiz vēlāk.
 
 ## Notifications component
@@ -48,13 +48,13 @@ tips-switcher-label = Padoms { $nr }
 tips-toast-button-expand-label = Uzzināt vairāk
 # Checkbox the user can click to adjust the block level of the new mask
 popover-custom-alias-explainer-promotional-block-checkbox = Liegt reklāmu e-pasta ziņojumus
-popover-custom-alias-explainer-promotional-block-tooltip-2 = Iespējojiet maskas funkciju “Bloķēt reklāmas epastus”, lai apturētu mārketinga epastu nonākšanu jūsu iesūtnē.
+popover-custom-alias-explainer-promotional-block-tooltip-2 = Iespējojiet aizsega funkciju “Bloķēt reklāmas epastus”, lai apturētu mārketinga epastu nonākšanu jūsu iesūtnē.
 popover-custom-alias-explainer-promotional-block-tooltip-trigger = Vairāk informācijas
 
 ## Tip about using custom masks
 
-tips-custom-alias-heading-2 = Masku izveide, izmantojot pielāgoto apakšdomēnu
-tips-custom-alias-content-2 = Viss, kas jums jādara, ir izveidot un kopīgot unikālu masku, kas izmanto jūsu pielāgoto apakšdomēnu — maska tiks ģenerēta automātiski. Piemēram, nākamreiz, kad iepirksieties tiešsaistē, mēģiniet izmantot “shop@customdomain.mozmail.com”.
+tips-custom-alias-heading-2 = Aizsega izveide, izmantojot pielāgoto apakšdomēnu
+tips-custom-alias-content-2 = Viss, kas jums jādara, ir izveidot un kopīgot unikālu aizsegu, kas izmanto jūsu pielāgoto apakšdomēnu — aizsegs tiks ģenerēta automātiski. Piemēram, nākamreiz, kad iepirksieties tiešsaistē, mēģiniet izmantot “shop@customdomain.mozmail.com”.
 
 ## Report of trackers removed from an email
 
@@ -176,9 +176,27 @@ first-reply-forwarded = Mēs nosūtījām šo atbildi sūtītājam { $sender }. 
 # Variables
 #   $sender (string) - the original sender's email address
 other-reply-not-forwarded-2 = Jūsu atbilde netika nosūtīta sūtītājam { $sender }.
+replies-only-available-with-premium = Atbildēšana uz pārsūtītajiem epastiem no jūsu maskētā epasta ir pieejama tikai ar { -brand-name-firefox-relay-premium }.
+replies-not-included-in-free-account-header = Atbildes nav iekļautas jūsu bezmaksas kontā
+reply-not-sent-header = Jūsu atbilde netika nosūtīta
+upgrade-to-reply-to-future-emails = Jauniniet tūlīt, lai sūtītu atbildes
+upgrade-for-more-protection = Jauniniet, lai iegūtu lielāku aizsardzību
+upgrade-to-premium = Pāriet uz { -brand-name-firefox-relay-premium }
+manage-your-masks = Pārvaldiet savas maskas
+
+## Email sent to first time free users
+
+first-time-user-email-welcome = Laipni lūdzam { -brand-name-firefox-relay }!
+first-time-user-email-preheader = Epasta aizsegšana jūsu identitātes aizsardzībai
+first-time-user-email-hero-primary-text = Kā { -brand-name-firefox } lietotājs, jūs bez maksas saņemat 5 epasta aizsegus. Izmantojiet tos, lai paslēptu savu īsto epasta adresi, aizsargātu savu identitāti un pārsūtītu uz savu iesūtni tikai tos epastus, kurus vēlaties.
+first-time-user-email-hero-secondary-text = Pārvaldiet visas savas aizsegus no sava { -brand-name-relay } informācijas paneļa.
 
 ## Email sent to people onboarding that receive their first forwarded email.
 
+our-promise-content = { -brand-name-relay } epasta aizsegs pārsūta uz jūsu epasta iesūtni visus ziņojumus, kas nosūtīti uz šo epasta masku, neatklājot sūtītājam jūsu īsto epasta adresi.
+# Variables
+#   $attrs (anchor tag attributes) - Includes the href (url string) which points to the relay extension add-on page.
+what-can-you-do-with-relay-point-one-subpoint-html = Vienkārši kopīgojiet epasta masku. Epasta maskas pārsūtīs epastus uz jūsu iesūtni. Maskas varat izveidot tieši vietnē { -brand-name-firefox }, izmantojot paplašinājumu <a { $attrs }>{ -brand-name-relay }</a> vai savā { -brand-name-relay } informācijas panelī.
 what-can-you-do-with-relay-point-two-subpoint = Epasta izsekotāji mūsdienās ir visur. { -brand-name-relay } e-pasta maskas palīdz jums likt tiem minēt.
 what-can-you-do-with-relay-point-three = Bloķējiet surogātpastu nokļūšanu savā iesūtnē un pat pilnībā izslēdziet maskas
 what-can-you-do-with-relay-point-three-subpoint = { -brand-name-relay } informācijas panelī varat izveidot maskas, apzīmēt tās, lai norādītu, kur tās lietojat, ieslēgt surogātpasta bloķēšanu un dzēst visas, kuras vairs nevēlaties.
