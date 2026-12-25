@@ -85,7 +85,7 @@ trackerreport-tracker-count =
     }
 trackerreport-confidentiality-notice = Šajos ziņojumos redzamā izsekotāja informācija un sūtītāja adrese netiek saglabāta pakalpojumā { -brand-name-firefox-relay } un ir iekļauta tikai ziņojumu vietrāžos URL. Mēs nesaglabājam jūsu epasta adreses.
 trackerreport-removal-explainer-heading = Kā darbojas izsekotāja noņemšana
-trackerreport-removal-explainer-content = { -brand-name-firefox-relay } tagad var noņemt bieži lietotos izsekotājus no epastiem, kas pārsūtīti, izmantojot jūsu epasta maskas. Jūs joprojām saņemsiet savus epastus, taču izsekotāji jūsu pārsūtītajos epastos tiks noņemti, lai jūs varētu saņemt savus epastus, netiekot izsekotiem. Lai iespējotu izsekotāja noņemšanu visām maskām vienlaikus, iespējojiet izsekotāja noņemšanu iestatījumos, nevis katrai maskai atsevišķi.
+trackerreport-removal-explainer-content = { -brand-name-firefox-relay } tagad var noņemt bieži lietotos izsekotājus no epastiem, kas pārsūtīti, izmantojot jūsu epasta aizsegs. Jūs joprojām saņemsiet savus epastus, taču izsekotāji jūsu pārsūtītajos epastos tiks noņemti, lai jūs varētu saņemt savus epastus, netiekot izsekotiem. Lai iespējotu izsekotāja noņemšanu visām maskām vienlaikus, iespējojiet izsekotāja noņemšanu iestatījumos, nevis katrai aizsegam atsevišķi.
 trackerreport-trackers-explainer-heading = Par e-pasta izsekotājiem
 trackerreport-trackers-explainer-content-part1 = Epasta izsekošana ir izplatīts uzraudzības un reklāmas rīks, kas ir pārņēmis daudzas iesūtnes. Šos izsekotājus var izmantot, lai labāk izprastu jūsu tiešsaistes uzvedību, intereses un epasta aktivitātes.
 trackerreport-trackers-explainer-content-part2 = Uzņēmums vai organizācija ieguls izsekotāju jums nosūtītajos epastos, parasti paslēptu attēlā vai saitē. Atverot epastu, izsekotāja kods nosūta datus atpakaļ uzņēmumam.
@@ -142,7 +142,7 @@ survey-csat-followup = Paldies par jūsu atsauksmēm. Mēs vēlētos uzzināt va
 ## January 2023 redesign
 
 relay-email-upgrade-for-more-protection = Jauniniet, lai iegūtu lielāku aizsardzību
-relay-email-manage-this-mask = Pārvaldīt šo masku
+relay-email-manage-this-mask = Pārvaldīt šo aizsegu
 relay-email-your-dashboard = Jūsu informācijas panelis
 # The byline for the premium email header that reads "by Firefox Relay Premium".
 # Variables:
@@ -176,13 +176,13 @@ first-reply-forwarded = Mēs nosūtījām šo atbildi sūtītājam { $sender }. 
 # Variables
 #   $sender (string) - the original sender's email address
 other-reply-not-forwarded-2 = Jūsu atbilde netika nosūtīta sūtītājam { $sender }.
-replies-only-available-with-premium = Atbildēšana uz pārsūtītajiem epastiem no jūsu maskētā epasta ir pieejama tikai ar { -brand-name-firefox-relay-premium }.
+replies-only-available-with-premium = Atbildēšana uz pārsūtītajiem epastiem no jūsu aizsegtu epasta ir pieejama tikai ar { -brand-name-firefox-relay-premium }.
 replies-not-included-in-free-account-header = Atbildes nav iekļautas jūsu bezmaksas kontā
 reply-not-sent-header = Jūsu atbilde netika nosūtīta
 upgrade-to-reply-to-future-emails = Jauniniet tūlīt, lai sūtītu atbildes
 upgrade-for-more-protection = Jauniniet, lai iegūtu lielāku aizsardzību
 upgrade-to-premium = Pāriet uz { -brand-name-firefox-relay-premium }
-manage-your-masks = Pārvaldiet savas maskas
+manage-your-masks = Pārvaldiet savas aizsegus
 
 ## Email sent to first time free users
 
@@ -196,26 +196,26 @@ first-time-user-email-hero-secondary-text = Pārvaldiet visas savas aizsegus no 
 our-promise-content = { -brand-name-relay } epasta aizsegs pārsūta uz jūsu epasta iesūtni visus ziņojumus, kas nosūtīti uz šo epasta masku, neatklājot sūtītājam jūsu īsto epasta adresi.
 # Variables
 #   $attrs (anchor tag attributes) - Includes the href (url string) which points to the relay extension add-on page.
-what-can-you-do-with-relay-point-one-subpoint-html = Vienkārši kopīgojiet epasta masku. Epasta maskas pārsūtīs epastus uz jūsu iesūtni. Maskas varat izveidot tieši vietnē { -brand-name-firefox }, izmantojot paplašinājumu <a { $attrs }>{ -brand-name-relay }</a> vai savā { -brand-name-relay } informācijas panelī.
-what-can-you-do-with-relay-point-two-subpoint = Epasta izsekotāji mūsdienās ir visur. { -brand-name-relay } e-pasta maskas palīdz jums likt tiem minēt.
-what-can-you-do-with-relay-point-three = Bloķējiet surogātpastu nokļūšanu savā iesūtnē un pat pilnībā izslēdziet maskas
-what-can-you-do-with-relay-point-three-subpoint = { -brand-name-relay } informācijas panelī varat izveidot maskas, apzīmēt tās, lai norādītu, kur tās lietojat, ieslēgt surogātpasta bloķēšanu un dzēst visas, kuras vairs nevēlaties.
+what-can-you-do-with-relay-point-one-subpoint-html = Vienkārši kopīgojiet epasta aizsegu. Epasta aizsegs pārsūtīs epastus uz jūsu iesūtni. Aizsegu varat izveidot tieši vietnē { -brand-name-firefox }, izmantojot paplašinājumu <a { $attrs }>{ -brand-name-relay }</a> vai savā { -brand-name-relay } informācijas panelī.
+what-can-you-do-with-relay-point-two-subpoint = Epasta izsekotāji mūsdienās ir visur. { -brand-name-relay } e-pasta aizsegs palīdz jums likt tiem minēt.
+what-can-you-do-with-relay-point-three = Bloķējiet surogātpastu nokļūšanu savā iesūtnē un pat pilnībā izslēdziet aizsegu
+what-can-you-do-with-relay-point-three-subpoint = { -brand-name-relay } informācijas panelī varat izveidot aizsegus, apzīmēt tās, lai norādītu, kur tās lietojat, ieslēgt surogātpasta bloķēšanu un dzēst visas, kuras vairs nevēlaties.
 forwarded-email-hero-header = Jūs saņēmāt savu pirmo pārsūtīto epastu!
-forwarded-email-hero-desc = Redzi to galveni? Tā parādīsies visos epastos, kas pārsūtīti, izmantojot { -brand-name-relay } maskas.
+forwarded-email-hero-desc = Redzi to galveni? Tā parādīsies visos epastos, kas pārsūtīti, izmantojot { -brand-name-relay } aizsegus.
 first-time-user-email-how-title = Kā darbojas { -brand-name-relay }
-first-time-user-email-how-item-1-header = Visur izmantojiet { -brand-name-relay } masku sava īstā epasta adreses vietā.
+first-time-user-email-how-item-1-header = Visur izmantojiet { -brand-name-relay } aizsegu sava īstā epasta adreses vietā.
 # Variables
 #   $url (string) - URL of add-on
 #   $attrs (string) - Inline attributes for the link
-first-time-user-email-how-item-1-subhead-html = Izveidojiet maskas tieši { -brand-name-firefox }, izmantojot <a href="{ $url }" { $attrs }>{ -brand-name-relay } pievienojumprogrammu</a> vai savā { -brand-name-relay } informācijas panelī.
-first-time-user-email-how-item-1-subhead-text = Izveidojiet maskas tieši { -brand-name-firefox }, izmantojot { -brand-name-relay } pievienojumprogrammu vai savā { -brand-name-relay } informācijas panelī.
+first-time-user-email-how-item-1-subhead-html = Izveidojiet aizsegus tieši { -brand-name-firefox }, izmantojot <a href="{ $url }" { $attrs }>{ -brand-name-relay } pievienojumprogrammu</a> vai savā { -brand-name-relay } informācijas panelī.
+first-time-user-email-how-item-1-subhead-text = Izveidojiet aizsegus tieši { -brand-name-firefox }, izmantojot { -brand-name-relay } pievienojumprogrammu vai savā { -brand-name-relay } informācijas panelī.
 first-time-user-email-how-item-2-header = Mēs pārsūtīsim visus epastus uz jūsu iesūtni
 first-time-user-email-how-item-2-subhead = Sūtītāji nekad neredzēs jūsu īsto adresi, un jūs jebkurā laikā varat bloķēt epastus.
-first-time-user-email-how-item-3-header = Pārvaldiet savas maskas no sava { -brand-name-relay } informācijas paneļa
+first-time-user-email-how-item-3-header = Pārvaldiet savas aizsegus no sava { -brand-name-relay } informācijas paneļa
 # Variables
 #   $url (string) - URL of the dashboard
 #   $attrs (string) - Inline attributes for the link
-first-time-user-email-how-item-3-subhead-html = <a href="{ $url }" { $attrs }>Pierakstieties</a>, lai izveidotu jaunas maskas, apzīmētu savas maskas un dzēstu maskas, kas saņem surogātpastu.
+first-time-user-email-how-item-3-subhead-html = <a href="{ $url }" { $attrs }>Pierakstieties</a>, lai izveidotu jaunas maskas, apzīmētu savas aizsegus un dzēstu aizsegus, kas saņem surogātpastu.
 first-time-user-email-how-item-3-subhead-text = Pierakstieties, lai izveidotu jaunas maskas, apzīmētu savas maskas un dzēstu maskas, kas saņem surogātpastu.
 first-time-user-email-extra-protection-inbox-phone-title = Papildu aizsardzība jūsu iesūtnei un tālrunim
 first-time-user-email-extra-protection-inbox-phone-subhead = Jauniniet uz { -brand-name-relay-premium }, lai iegūtu neierobežotu epasta masku skaitu, kā arī tālruņa masku sava īstā numura aizsardzībai.
