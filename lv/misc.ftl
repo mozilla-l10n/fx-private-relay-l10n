@@ -116,6 +116,7 @@ offer-countdown-timer-hours = Stundas
 ## Email sent to people onboarding that receive their first forwarded email.
 
 what-can-you-do-with-relay-point-two-subpoint = Epasta izsekotāji mūsdienās ir visur. { -brand-name-relay } e-pasta maskas palīdz jums likt tiem minēt.
+what-can-you-do-with-relay-point-three = Bloķējiet surogātpastu nokļūšanu savā iesūtnē un pat pilnībā izslēdziet maskas
 # Variables
 #   $url (string) - URL of the support team website
 #   $attrs (string) - In-line attributes for the link
