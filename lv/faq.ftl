@@ -11,23 +11,23 @@ faq-headline = Biežāk uzdotie jautājumi
 #  $size (number): maximum size for attachments
 #  $unit (string): unit of measurement (e.g. MB for Megabyte)
 email-size-limit = { $size } { $unit }
-faq-question-what-is-question-2 = Kas ir { -brand-name-relay } epasta maska?
-faq-question-what-is-answer-2 = Epasta maskas ir maskētas jeb privātas epasta adreses, kas pārsūta ziņojumus uz jūsu patieso epasta adresi. Šīs maskas ļauj jums kopīgot adresi ar trešajām pusēm, kas maskēs jūsu patieso epasta adresi un pārsūtīs ziņojumus uz to.
+faq-question-what-is-question-2 = Kas ir { -brand-name-relay } epasta aizsegs?
+faq-question-what-is-answer-2 = Epasta aizsegs ir maskētas jeb privātas epasta adreses, kas pārsūta ziņojumus uz jūsu patieso epasta adresi. Šie aizsegi ļauj jums kopīgot adresi ar trešajām pusēm, kas maskēs jūsu patieso epasta adresi un pārsūtīs ziņojumus uz to.
 faq-question-missing-emails-question-2 = Es nesaņemu ziņojumus no savām epasta maskām
-faq-question-missing-emails-answer-a-2 = Ir daži iemesli, kāpēc jūs, iespējams, nesaņemat epastus, kas pārsūtīti, izmantojot maskas. Šie iemesli ir šādi:
+faq-question-missing-emails-answer-a-2 = Pastāv vairāki iemesli, kāpēc jūs, iespējams, nesaņemat epasta ziņojumus, kas pārsūtīti, izmantojot jūsu aizsegus. Iespējamie iemesli:
 faq-question-missing-emails-answer-reason-spam = Ziņojumi nonāk surogātpasta mapē
-faq-question-missing-emails-answer-reason-blocked-2 = Jūsu epasta pakalpojumu sniedzējs bloķē jūsu epasta maskas.
+faq-question-missing-emails-answer-reason-blocked-2 = Jūsu epasta pakalpojumu sniedzējs bloķē jūsu epasta aizsegus.
 faq-question-missing-emails-answer-reason-size = Pārsūtītajam epastam ir pielikums, kas ir lielāks par { email-size-limit }
-faq-question-missing-emails-answer-reason-not-accepted-2 = Vietne nepieņem epasta maskas
-faq-question-missing-emails-answer-reason-turned-off-2 = Iespējams, maskai ir izslēgta pāradresācija.
+faq-question-missing-emails-answer-reason-not-accepted-2 = Vietne nepieņem epasta aizsegus
+faq-question-missing-emails-answer-reason-turned-off-2 = Iespējams, aizsegam ir izslēgta pāradresācija.
 faq-question-missing-emails-answer-reason-delay = { -brand-name-relay } ziņojumu pārsūtīšana var aizņemt ilgāku laiku nekā parasti.
 #   $url (url) - link to the support site
 #   $attrs (string) - specific attributes added to external links
 #   $url (url) - link to the support site
 #   $attrs (string) - specific attributes added to external links
 faq-question-missing-emails-answer-support-site-html = Ja rodas kāda no šīm problēmām, lūdzu, <a href="{ $url }" { $attrs }>apmeklējiet mūsu atbalsta vietni</a>.
-faq-question-use-cases-question-2 = Kad man vajadzētu lietot { -brand-name-relay } epasta maskas?
-faq-question-use-cases-answer-part1-2 = Jūs varat izmantot { -brand-name-relay } epasta maskas lielākajā daļā vietu, kur izmantotu savu parasto epasta adresi. Mēs iesakām tās izmantot, reģistrējoties mārketinga/informatīviem epastiem, kuros, iespējams, vēlēsities kontrolēt, vai nākotnē saņemsiet epastus.
+faq-question-use-cases-question-2 = Kad man vajadzētu lietot { -brand-name-relay } epasta aizsegu?
+faq-question-use-cases-answer-part1-2 = Jūs varat izmantot { -brand-name-relay } epasta aizsegus lielākajā daļā vietu, kur izmantotu savu parasto epasta adresi. Mēs iesakām tās izmantot, reģistrējoties mārketinga/informatīviem epastiem, kuros, iespējams, vēlēsities kontrolēt, vai nākotnē saņemsiet epastus.
 faq-question-use-cases-answer-part2-2 = Mēs neiesakām lietot maskas, ja nepieciešama identitātes pārbaude, vai ļoti svarīgiem epastiem vai tiem, kuriem jāsaņem pielikumi. Piemēram, jūs vēlēsities kopīgot savu patieso epasta adresi ar savu banku, ārstu un advokātu, kā arī saņemot koncertu vai aviobiļešu iekāpšanas kartes.
 faq-question-2-question-2 = Kāpēc vietne nepieņem manu { -brand-name-relay } epasta masku?
 # Variables:
