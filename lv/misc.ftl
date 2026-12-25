@@ -216,9 +216,9 @@ first-time-user-email-how-item-3-header = Pārvaldiet savas aizsegus no sava { -
 #   $url (string) - URL of the dashboard
 #   $attrs (string) - Inline attributes for the link
 first-time-user-email-how-item-3-subhead-html = <a href="{ $url }" { $attrs }>Pierakstieties</a>, lai izveidotu jaunas maskas, apzīmētu savas aizsegus un dzēstu aizsegus, kas saņem surogātpastu.
-first-time-user-email-how-item-3-subhead-text = Pierakstieties, lai izveidotu jaunas maskas, apzīmētu savas maskas un dzēstu maskas, kas saņem surogātpastu.
+first-time-user-email-how-item-3-subhead-text = Pierakstieties, lai izveidotu jaunus aizsegus, apzīmētu savas aizsegus un dzēstu aizsegus, kas saņem surogātpastu.
 first-time-user-email-extra-protection-inbox-phone-title = Papildu aizsardzība jūsu iesūtnei un tālrunim
-first-time-user-email-extra-protection-inbox-phone-subhead = Jauniniet uz { -brand-name-relay-premium }, lai iegūtu neierobežotu epasta masku skaitu, kā arī tālruņa masku sava īstā numura aizsardzībai.
+first-time-user-email-extra-protection-inbox-phone-subhead = Jauniniet uz { -brand-name-relay-premium }, lai iegūtu neierobežotu epasta aizsegu skaitu, kā arī tālruņa aizsegu sava īstā numura aizsardzībai.
 first-time-user-email-extra-protection-cta = Iegūstiet { -brand-name-relay-premium }
 first-time-user-email-questions-title = Jautājumi par { -brand-name-firefox-relay }?
 # Variables
@@ -237,34 +237,34 @@ first-time-user-email-footer-text-privacy = Noteikumi un konfidencialitāte
 
 ## Updated first-time user welcome email (MPP-4613)
 
-first-time-user-email-welcome-subhead-2 = Maskējiet savu epastu. Kontrolējiet savu iesūtni.
+first-time-user-email-welcome-subhead-2 = Aizsedziet savu epastu. Kontrolējiet savu iesūtni.
 # Variables
 #   $mask_limit (number) - the number of free email masks available
-first-time-user-email-hero-primary-text-2 = Jums ir { $mask_limit } bezmaksas epasta maskas, kas ir gatavas lietošanai. Izmantojiet vienu no tām, iepērkoties tiešsaistē vai reģistrējoties jaunam kontam vai lietotnei.
+first-time-user-email-hero-primary-text-2 = Jums ir { $mask_limit } bezmaksas epasta aizsegi, kas ir gatavas lietošanai. Izmantojiet vienu no tām, iepērkoties tiešsaistē vai reģistrējoties jaunam kontam vai lietotnei.
 first-time-user-email-cta-dashboard-button-2 = Dodieties uz { -brand-name-firefox-relay }
-first-time-user-email-how-item-1-header-2 = Izveidojiet masku dažu sekunžu laikā
+first-time-user-email-how-item-1-header-2 = Izveidojiet aizsegu dažu sekunžu laikā
 
 ## Updated first-time user welcome email (v3)
 
 first-time-user-email-welcome-subhead-3 = Jūsu epasta adrese var tikt izmantota, lai izsekotu jūs tiešsaistē — mēs esam šeit, lai palīdzētu tam pielikt punktu.
 # Variables
 #   $mask_limit (number) - the number of free email masks available
-first-time-user-email-hero-primary-text-3 = Kā { -brand-name-firefox } lietotājs, jūs bez maksas saņemat { $mask_limit } epasta maskas. Izmantojiet tās, lai paslēptu savu īsto epasta adresi, aizsargātu savu identitāti un pārsūtītu uz savu iesūtni tikai tos epastus, kurus vēlaties saņemt.
-first-time-user-email-hero-secondary-text-3 = Pārvaldiet visas savas maskas no sava { -brand-name-relay } informācijas paneļa.
-first-time-user-email-cta-dashboard-button-3 = Iemācieties lietot epasta maskas
+first-time-user-email-hero-primary-text-3 = Kā { -brand-name-firefox } lietotājs, jūs bez maksas saņemat { $mask_limit } epasta aizsegus. Izmantojiet tos, lai paslēptu savu īsto epasta adresi, aizsargātu savu identitāti un pārsūtītu uz savu iesūtni tikai tos epastus, kurus vēlaties saņemt.
+first-time-user-email-hero-secondary-text-3 = Pārvaldiet visas savus aizsegus no sava { -brand-name-relay } informācijas paneļa.
+first-time-user-email-cta-dashboard-button-3 = Iemācieties lietot epasta aizsegus
 # Variables
 #   $url (string) - link to the Relay add-on
 #   $attrs (string) - link attributes
 first-time-user-email-how-item-1-subhead-2-html = Tieši { -brand-name-firefox } pārlūkā, izmantojot <a href="{ $url }" { $attrs }>{ -brand-name-relay } pievienojumprogrammu</a> vai no sava informācijas paneļa.
 first-time-user-email-how-item-1-subhead-text-2 = Tieši { -brand-name-firefox } pārlūkā, ar { -brand-name-relay } pievienojumprogrammu vai no sava informācijas paneļa.
 first-time-user-email-how-item-2-header-2 = Pārsūtiet vēlamos epastus
-first-time-user-email-how-item-2-subhead-2 = Sūtītāji nekad neredz jūsu īsto adresi. Turpiniet izmantot masku, lai paslēptu savu īsto epastu vai bloķētu saņemtos epastus.
+first-time-user-email-how-item-2-subhead-2 = Sūtītāji nekad neredz jūsu īsto adresi. Turpiniet izmantot aizsegu, lai paslēptu savu īsto epastu vai bloķētu saņemtos epastus.
 first-time-user-email-how-item-3-header-2 = Jūs kontrolējat situāciju
 # Variables
 #   $url (string) - link to sign in
 #   $attrs (string) - link attributes
-first-time-user-email-how-item-3-subhead-2-html = <a href="{ $url }" { $attrs }>Pierakstieties</a>, lai jebkurā laikā izveidotu, apzīmētu vai dzēstu maskas.
-first-time-user-email-how-item-3-subhead-text-2 = Pierakstieties, lai jebkurā laikā izveidotu, apzīmētu vai dzēstu maskas.
+first-time-user-email-how-item-3-subhead-2-html = <a href="{ $url }" { $attrs }>Pierakstieties</a>, lai jebkurā laikā izveidotu, apzīmētu vai dzēstu aizsegus.
+first-time-user-email-how-item-3-subhead-text-2 = Pierakstieties, lai jebkurā laikā izveidotu, apzīmētu vai dzēstu aizsegu.
 # Variables
 #   $url (string) - link to support center
 #   $attrs (string) - link attributes
@@ -276,15 +276,15 @@ first-time-user-email-footer-text-1-2 = Jūs saņemat šo automātisko epastu k�
 
 # Variables:
 #   $free_tier_limit (number) - Maximum email masks created for free account, currently 50
-api-error-free-tier-limit = Jūs esat izmantojis visas { $free_tier_limit } epasta maskas, kas iekļautas jūsu bezmaksas kontā. Varat atkārtoti izmantot esošu masku, taču drošākā iespēja ir katram kontam izmantot unikālu masku.
-api-error-free-tier-no-subdomain-masks = Jūsu bezmaksas kontā nav iekļauti pielāgoti apakšdomēni maskām. Lai izveidotu pielāgotas maskas, jauniniet uz { -brand-name-relay-premium }.
+api-error-free-tier-limit = Jūs esat izmantojis visus { $free_tier_limit } epasta aizsegus, kas iekļautas jūsu bezmaksas kontā. Varat atkārtoti izmantot esošos aizsegus, taču drošākā iespēja ir katram kontam izmantot unikālu aizsegu.
+api-error-free-tier-no-subdomain-masks = Jūsu bezmaksas kontā nav iekļauti pielāgoti apakšdomēni aizsegiem. Lai izveidotu pielāgotus aizsegus, pārejiet uz { -brand-name-relay-premium }.
 # Variables:
 #   $unavailable_address (string) - User-set subdomain that is not allowed
-api-error-address-unavailable = Adrese “{ $unavailable_address }” neizdevās izveidot. Lūdzu, mēģiniet vēlreiz ar citu maskas nosaukumu.
+api-error-address-unavailable = Adrese “{ $unavailable_address }” neizdevās izveidot. Lūdzu, mēģiniet vēlreiz ar citu aizsega nosaukumu.
 api-error-need-subdomain = Pirms pielāgotas epasta adreses izveides, lūdzu, atlasiet apakšdomēnu.
 api-error-account-is-paused = Jūsu konta darbība ir apturēta.
 # Variables:
 #   $duplicate_address (string) - User-set email address that already exists
-api-error-duplicate-address = “{ $duplicate_address }” jau pastāv. Lūdzu, mēģiniet vēlreiz ar citu maskas nosaukumu.
+api-error-duplicate-address = “{ $duplicate_address }” jau pastāv. Lūdzu, mēģiniet vēlreiz ar citu aizsega nosaukumu.
 api-error-address-not-editable = Jūs nevarat rediģēt esošu domēna adreses lauku.
 api-error-account-is-inactive = Jūsu konts nav aktīvs.
