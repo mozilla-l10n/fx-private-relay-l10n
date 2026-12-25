@@ -84,14 +84,38 @@ trackerreport-tracker-count =
        *[other] { $count } izsekotāji
     }
 trackerreport-confidentiality-notice = Šajos ziņojumos redzamā izsekotāja informācija un sūtītāja adrese netiek saglabāta pakalpojumā { -brand-name-firefox-relay } un ir iekļauta tikai ziņojumu vietrāžos URL. Mēs nesaglabājam jūsu epasta adreses.
+trackerreport-removal-explainer-heading = Kā darbojas izsekotāja noņemšana
+trackerreport-removal-explainer-content = { -brand-name-firefox-relay } tagad var noņemt bieži lietotos izsekotājus no epastiem, kas pārsūtīti, izmantojot jūsu epasta maskas. Jūs joprojām saņemsiet savus epastus, taču izsekotāji jūsu pārsūtītajos epastos tiks noņemti, lai jūs varētu saņemt savus epastus, netiekot izsekotiem. Lai iespējotu izsekotāja noņemšanu visām maskām vienlaikus, iespējojiet izsekotāja noņemšanu iestatījumos, nevis katrai maskai atsevišķi.
+trackerreport-trackers-explainer-heading = Par e-pasta izsekotājiem
+trackerreport-trackers-explainer-content-part1 = Epasta izsekošana ir izplatīts uzraudzības un reklāmas rīks, kas ir pārņēmis daudzas iesūtnes. Šos izsekotājus var izmantot, lai labāk izprastu jūsu tiešsaistes uzvedību, intereses un epasta aktivitātes.
+trackerreport-trackers-explainer-content-part2 = Uzņēmums vai organizācija ieguls izsekotāju jums nosūtītajos epastos, parasti paslēptu attēlā vai saitē. Atverot epastu, izsekotāja kods nosūta datus atpakaļ uzņēmumam.
+trackerreport-breakage-warning-2 = Svarīgi: Noņemot izsekotājus, jūsu epasts var izskatīties bojāts, jo izsekotāji bieži ir ietverti attēlos un saitēs. Šādus epastus nevar labot vai atgūt.
 trackerreport-faq-heading = Izplatītākie jautājumi par izsekotājiem e-pastā
+trackerreport-faq-cta = Skatiet vairāk bieži uzdoto jautājumu par { -brand-name-firefox-relay }
+trackerreport-loading = Notiek izsekošanas ierīces noņemšanas ziņojuma ielāde…
+trackerreport-load-error = Radot izsekošanas ierīces noņemšanas pārskatu, radās kļūda. Lūdzu, atsvaidziniet lapu, lai mēģinātu vēlreiz.
 
 ## Tracker warning page
 
+contains-tracker-title = Šī saite vai attēls satur izsekotāju
+# Variables:
+#   $sender (string) - Sender of the email, e.g. person@email.com
+#   $datetime (string) - Time and date of when the email was sent, e.g. 05/06/2023 at 10:53pm EST
+contains-tracker-description = Epasta izsekotāji ir novērošanas rīki, ko uzņēmumi iegulda epastos, lai izsekotu jūsu tiešsaistes uzvedību. Lai aizsargātu jūsu privātumu, mēs noņēmām šo izsekotāju no epasta, ko nosūtīja <u>{ $sender } </u> { $datetime }.
+contains-tracker-warning-title = Vai joprojām vēlaties skatīt saiti?
 contains-tracker-warning-description = Brīdinājums: šīs saites atvēršana nosūtīs informāciju par Tevi nosūtītājam
+contains-tracker-warning-view-link-cta = Jā, skatīt saiti
+contains-tracker-faq-section-title = Bieži uzdotie jautājumi par e-pasta izsekotājiem
+# This is a label displayed on top of a large number representing the number of days that the introductory pricing offer is still valid
+# There's not much room for this (about five characters), so this might need abbreviating.
+offer-countdown-timer-days = Dienas
+# This is a label displayed on top of a large number representing the number of hours of the remaining time that the introductory pricing offer is still valid
+# There's not much room for this (about five characters), so this might need abbreviating.
+offer-countdown-timer-hours = Stundas
 
 ## Email sent to people onboarding that receive their first forwarded email.
 
+what-can-you-do-with-relay-point-two-subpoint = Epasta izsekotāji mūsdienās ir visur. { -brand-name-relay } e-pasta maskas palīdz jums likt tiem minēt.
 # Variables
 #   $url (string) - URL of the support team website
 #   $attrs (string) - In-line attributes for the link
