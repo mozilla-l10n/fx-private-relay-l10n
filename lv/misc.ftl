@@ -222,7 +222,7 @@ first-time-user-email-how-item-3-header = Pārvaldiet savas aizsegus no sava { -
 # Variables
 #   $url (string) - URL of the dashboard
 #   $attrs (string) - Inline attributes for the link
-first-time-user-email-how-item-3-subhead-html = <a href="{ $url }" { $attrs }>Pierakstieties</a>, lai izveidotu jaunas maskas, apzīmētu savas aizsegus un dzēstu aizsegus, kas saņem surogātpastu.
+first-time-user-email-how-item-3-subhead-html = <a href="{ $url }" { $attrs }>Piesakieties</a>, lai veidotu jaunus aizsegus, piešķirtu tiem iezīmes un dzēstu tos, kuri saņem surogātpastu.
 first-time-user-email-how-item-3-subhead-text = Pierakstieties, lai izveidotu jaunus aizsegus, apzīmētu savas aizsegus un dzēstu aizsegus, kas saņem surogātpastu.
 first-time-user-email-extra-protection-inbox-phone-title = Papildu aizsardzība jūsu iesūtnei un tālrunim
 first-time-user-email-extra-protection-inbox-phone-subhead = Jauniniet uz { -brand-name-relay-premium }, lai iegūtu neierobežotu epasta aizsegu skaitu, kā arī tālruņa aizsegu sava īstā numura aizsardzībai.

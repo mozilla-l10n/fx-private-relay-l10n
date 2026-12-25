@@ -3,6 +3,24 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## HERO SECTION
+
+hero-section-title = Aizsargājiet savu identitāti ar drošu tālruņa numura un epasta aizsegšanu
+hero-section-body = Mūsu drošie un ērti lietojamie epasta adrešu un tālruņa numuru aizsegi palīdz neizpaust jūsu identitāti, lai jūs varētu anonīmi izveidot jaunus kontus, bloķēt surogātpasta īsziņas un nevēlamus zvanus un iesūtnē saņemt tikai vēlamos epasta ziņojumus.
+hero-section-cta = Sākt darbu
+# Context: This describes the various websites and magazines who have mentioned Firefox Relay. 
+# Example: "As seen in FORBES magainze and LifeHacker website"
+hero-section-social-proof = Kā redzams
+
+## BUNDLE BANNER SECTION
+
+# Variables:
+#   $monthly_price (string) - the monthly cost (including currency symbol) for a given plan. Examples: $0.99, 0,99 €
+bundle-banner-header-2 = Tikai ierobežotu laiku: { -brand-name-relay-premium } + { -brand-name-mozilla-vpn } par { $monthly_price }/mēnesī
+# Variables:
+#   $savings (string) - the percentage saved (including % symbol) for a given plan. Examples: 50%, 70%
+bundle-banner-body-3 = { -brand-name-mozilla-vpn } aizsargā jūs no izsekošanas un novērošanas, kamēr spēlējat spēles, veicat bankas darbības tiešsaistē vai veicat darbu. Pievienojiet to { -brand-name-firefox-relay }, lai saņemtu { $savings } atlaidi.
+
 ## PRICING MATRIX SECTION
 
 plan-matrix-feature-promo-email-blocking = Liegt reklāmu e-pasta ziņojumus
