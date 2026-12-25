@@ -112,6 +112,70 @@ offer-countdown-timer-days = Dienas
 # This is a label displayed on top of a large number representing the number of hours of the remaining time that the introductory pricing offer is still valid
 # There's not much room for this (about five characters), so this might need abbreviating.
 offer-countdown-timer-hours = Stundas
+# This is a label displayed on top of a large number representing the number of minutes of the remaining time that the introductory pricing offer is still valid
+# There's not much room for this (about five characters), hence the abbreviation.
+offer-countdown-timer-minutes = Min.
+# This is a label displayed on top of a large number representing the number of seconds of the remaining time that the introductory pricing offer is still valid
+# There's not much room for this (about five characters), hence the abbreviation.
+offer-countdown-timer-seconds = Sek.
+
+## Evergreen Survey (displayed on the profile page)
+
+survey-question-1 = Vērtējot skalā no 1 līdz 10, cik liela ir iespēja, ka jūs ieteiktu { -brand-name-relay } draugam vai kolēģim?
+survey-option-very-likely = Ļoti iespējams
+survey-option-not-likely = Maz ticams
+survey-option-dismiss = Noraidīt
+
+## CSAT survey
+
+survey-csat-question = Cik apmierināts esat ar savu { -brand-name-firefox-relay } pieredzi?
+survey-csat-answer-very-dissatisfied = Ļoti neapmierināts
+survey-csat-answer-dissatisfied = Neapmierināts
+survey-csat-answer-neutral = Neitrāls
+survey-csat-answer-satisfied = Apmierināts
+survey-csat-answer-very-satisfied = Ļoti apmierināts
+# This is a link that the user can click to get to the two-minute survey.
+# It appears after the user has answered survey-csat-question:
+survey-csat-followup = Paldies par jūsu atsauksmēm. Mēs vēlētos uzzināt vairāk par to, kā mēs varam uzlabot { -brand-name-relay } jūsu vajadzībām. Vai jūs būtu ar mieru aizpildīt divu minūšu aptauju?
+
+## Email wrapping (header and footer messages wrapped around forwarded emails)
+## January 2023 redesign
+
+relay-email-upgrade-for-more-protection = Jauniniet, lai iegūtu lielāku aizsardzību
+relay-email-manage-this-mask = Pārvaldīt šo masku
+relay-email-your-dashboard = Jūsu informācijas panelis
+# The byline for the premium email header that reads "by Firefox Relay Premium".
+# Variables:
+#   $url (string) - The URL of the Relay dashboard
+#   $attrs (string) - Inline attributes for the <a> link
+relay-email-premium-byline-html = no <a href="{ $url }" { $attrs }>{ -brand-name-firefox-relay-premium } </a>
+# The byline for the email header that reads "by Firefox Relay"
+# Variables:
+#   $url (string) - The URL of the Relay dashboard
+#   $attrs (string) - Inline attributes for the <a> link
+relay-email-byline-html = no <a href="{ $url }" { $attrs }>{ -brand-name-firefox-relay }</a>
+# The link to manage this Relay mask
+# Variables:
+#   $url (string) - The URL of the Relay dashboard
+#   $attrs (string) - Inline attributes for the <a> link
+relay-email-forwarded-from-html = Pārsūtīts no <a href="{ $url }" { $attrs }>{ $email_address } </a>
+# Variables:
+#   $number (number) - the number of email trackers removed
+relay-email-trackers-removed =
+    { $number ->
+        [one] 1 epasta izsekotājs ir noņemts
+        [zero] Noņemti { $number } epasta izsekotāji
+       *[other] Noņemti { $number } epasta izsekotāji
+    }
+
+## Email sent to free users who try to reply
+
+# Variables
+#   $sender (string) - the original sender's email address
+first-reply-forwarded = Mēs nosūtījām šo atbildi sūtītājam { $sender }. Taču turpmāk jūsu atbildes netiks sūtītas.
+# Variables
+#   $sender (string) - the original sender's email address
+other-reply-not-forwarded-2 = Jūsu atbilde netika nosūtīta sūtītājam { $sender }.
 
 ## Email sent to people onboarding that receive their first forwarded email.
 
@@ -177,8 +241,32 @@ first-time-user-email-how-item-1-subhead-2-html = Tieši { -brand-name-firefox }
 first-time-user-email-how-item-1-subhead-text-2 = Tieši { -brand-name-firefox } pārlūkā, ar { -brand-name-relay } pievienojumprogrammu vai no sava informācijas paneļa.
 first-time-user-email-how-item-2-header-2 = Pārsūtiet vēlamos epastus
 first-time-user-email-how-item-2-subhead-2 = Sūtītāji nekad neredz jūsu īsto adresi. Turpiniet izmantot masku, lai paslēptu savu īsto epastu vai bloķētu saņemtos epastus.
+first-time-user-email-how-item-3-header-2 = Jūs kontrolējat situāciju
+# Variables
+#   $url (string) - link to sign in
+#   $attrs (string) - link attributes
+first-time-user-email-how-item-3-subhead-2-html = <a href="{ $url }" { $attrs }>Pierakstieties</a>, lai jebkurā laikā izveidotu, apzīmētu vai dzēstu maskas.
+first-time-user-email-how-item-3-subhead-text-2 = Pierakstieties, lai jebkurā laikā izveidotu, apzīmētu vai dzēstu maskas.
 # Variables
 #   $url (string) - link to support center
 #   $attrs (string) - link attributes
 first-time-user-email-questions-subhead-2-html = Apmeklē mūsu <a href="{ $url }" { $attrs }>palīdzības centru</a>, lai iegūtu palīdzību
 first-time-user-email-questions-subhead-text-2 = Apmeklē mūsu palīdzības centru, lai iegūtu palīdzību
+first-time-user-email-footer-text-1-2 = Jūs saņemat šo automātisko epastu kā { -brand-name-firefox-relay } abonents. Ja saņēmāt to kļūdas dēļ, nekādas darbības nav jāveic.
+
+## API error messages
+
+# Variables:
+#   $free_tier_limit (number) - Maximum email masks created for free account, currently 50
+api-error-free-tier-limit = Jūs esat izmantojis visas { $free_tier_limit } epasta maskas, kas iekļautas jūsu bezmaksas kontā. Varat atkārtoti izmantot esošu masku, taču drošākā iespēja ir katram kontam izmantot unikālu masku.
+api-error-free-tier-no-subdomain-masks = Jūsu bezmaksas kontā nav iekļauti pielāgoti apakšdomēni maskām. Lai izveidotu pielāgotas maskas, jauniniet uz { -brand-name-relay-premium }.
+# Variables:
+#   $unavailable_address (string) - User-set subdomain that is not allowed
+api-error-address-unavailable = Adrese “{ $unavailable_address }” neizdevās izveidot. Lūdzu, mēģiniet vēlreiz ar citu maskas nosaukumu.
+api-error-need-subdomain = Pirms pielāgotas epasta adreses izveides, lūdzu, atlasiet apakšdomēnu.
+api-error-account-is-paused = Jūsu konta darbība ir apturēta.
+# Variables:
+#   $duplicate_address (string) - User-set email address that already exists
+api-error-duplicate-address = “{ $duplicate_address }” jau pastāv. Lūdzu, mēģiniet vēlreiz ar citu maskas nosaukumu.
+api-error-address-not-editable = Jūs nevarat rediģēt esošu domēna adreses lauku.
+api-error-account-is-inactive = Jūsu konts nav aktīvs.
