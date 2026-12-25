@@ -117,14 +117,66 @@ offer-countdown-timer-hours = Stundas
 
 what-can-you-do-with-relay-point-two-subpoint = Epasta izsekotāji mūsdienās ir visur. { -brand-name-relay } e-pasta maskas palīdz jums likt tiem minēt.
 what-can-you-do-with-relay-point-three = Bloķējiet surogātpastu nokļūšanu savā iesūtnē un pat pilnībā izslēdziet maskas
+what-can-you-do-with-relay-point-three-subpoint = { -brand-name-relay } informācijas panelī varat izveidot maskas, apzīmēt tās, lai norādītu, kur tās lietojat, ieslēgt surogātpasta bloķēšanu un dzēst visas, kuras vairs nevēlaties.
+forwarded-email-hero-header = Jūs saņēmāt savu pirmo pārsūtīto epastu!
+forwarded-email-hero-desc = Redzi to galveni? Tā parādīsies visos epastos, kas pārsūtīti, izmantojot { -brand-name-relay } maskas.
+first-time-user-email-how-title = Kā darbojas { -brand-name-relay }
+first-time-user-email-how-item-1-header = Visur izmantojiet { -brand-name-relay } masku sava īstā epasta adreses vietā.
+# Variables
+#   $url (string) - URL of add-on
+#   $attrs (string) - Inline attributes for the link
+first-time-user-email-how-item-1-subhead-html = Izveidojiet maskas tieši { -brand-name-firefox }, izmantojot <a href="{ $url }" { $attrs }>{ -brand-name-relay } pievienojumprogrammu</a> vai savā { -brand-name-relay } informācijas panelī.
+first-time-user-email-how-item-1-subhead-text = Izveidojiet maskas tieši { -brand-name-firefox }, izmantojot { -brand-name-relay } pievienojumprogrammu vai savā { -brand-name-relay } informācijas panelī.
+first-time-user-email-how-item-2-header = Mēs pārsūtīsim visus epastus uz jūsu iesūtni
+first-time-user-email-how-item-2-subhead = Sūtītāji nekad neredzēs jūsu īsto adresi, un jūs jebkurā laikā varat bloķēt epastus.
+first-time-user-email-how-item-3-header = Pārvaldiet savas maskas no sava { -brand-name-relay } informācijas paneļa
+# Variables
+#   $url (string) - URL of the dashboard
+#   $attrs (string) - Inline attributes for the link
+first-time-user-email-how-item-3-subhead-html = <a href="{ $url }" { $attrs }>Pierakstieties</a>, lai izveidotu jaunas maskas, apzīmētu savas maskas un dzēstu maskas, kas saņem surogātpastu.
+first-time-user-email-how-item-3-subhead-text = Pierakstieties, lai izveidotu jaunas maskas, apzīmētu savas maskas un dzēstu maskas, kas saņem surogātpastu.
+first-time-user-email-extra-protection-inbox-phone-title = Papildu aizsardzība jūsu iesūtnei un tālrunim
+first-time-user-email-extra-protection-inbox-phone-subhead = Jauniniet uz { -brand-name-relay-premium }, lai iegūtu neierobežotu epasta masku skaitu, kā arī tālruņa masku sava īstā numura aizsardzībai.
+first-time-user-email-extra-protection-cta = Iegūstiet { -brand-name-relay-premium }
+first-time-user-email-questions-title = Jautājumi par { -brand-name-firefox-relay }?
+# Variables
+#   $url (string) - URL of the support team website
+#   $attrs (string) - In-line attributes for the link
+first-time-user-email-questions-subhead-html = Mūsu <a href="{ $url }" { $attrs }>atbalsta komanda</a> ir gatava palīdzēt.
+first-time-user-email-questions-subhead-text = Mūsu atbalsta komanda ir gatava palīdzēt.
+first-time-user-email-footer-text-1 = Jūs saņemat šo automātisko e-pastu kā { -brand-name-firefox-relay } abonents, kas pirmo reizi izmantoja { -brand-name-relay } . Ja saņēmāt to kļūdas dēļ, nav jāveic nekādas darbības.
 # Variables
 #   $url (string) - URL of the support team website
 #   $attrs (string) - In-line attributes for the link
 first-time-user-email-footer-text-2-html = Lūgums apmeklēt <a href="{ $url }" { $attrs }>{ -brand-name-mozilla } atbalstu</a>, lai iegūtu vairāk informācijas.
 first-time-user-email-footer-text-2-text = Lūgums apmeklēt { -brand-name-mozilla } atbalstu, lai iegūtu vairāk informācijas.
+first-time-user-email-footer-text-legal = Juridiskā informācija
+first-time-user-email-footer-text-privacy = Noteikumi un konfidencialitāte
+
+## Updated first-time user welcome email (MPP-4613)
+
+first-time-user-email-welcome-subhead-2 = Maskējiet savu epastu. Kontrolējiet savu iesūtni.
+# Variables
+#   $mask_limit (number) - the number of free email masks available
+first-time-user-email-hero-primary-text-2 = Jums ir { $mask_limit } bezmaksas epasta maskas, kas ir gatavas lietošanai. Izmantojiet vienu no tām, iepērkoties tiešsaistē vai reģistrējoties jaunam kontam vai lietotnei.
+first-time-user-email-cta-dashboard-button-2 = Dodieties uz { -brand-name-firefox-relay }
+first-time-user-email-how-item-1-header-2 = Izveidojiet masku dažu sekunžu laikā
 
 ## Updated first-time user welcome email (v3)
 
+first-time-user-email-welcome-subhead-3 = Jūsu epasta adrese var tikt izmantota, lai izsekotu jūs tiešsaistē — mēs esam šeit, lai palīdzētu tam pielikt punktu.
+# Variables
+#   $mask_limit (number) - the number of free email masks available
+first-time-user-email-hero-primary-text-3 = Kā { -brand-name-firefox } lietotājs, jūs bez maksas saņemat { $mask_limit } epasta maskas. Izmantojiet tās, lai paslēptu savu īsto epasta adresi, aizsargātu savu identitāti un pārsūtītu uz savu iesūtni tikai tos epastus, kurus vēlaties saņemt.
+first-time-user-email-hero-secondary-text-3 = Pārvaldiet visas savas maskas no sava { -brand-name-relay } informācijas paneļa.
+first-time-user-email-cta-dashboard-button-3 = Iemācieties lietot epasta maskas
+# Variables
+#   $url (string) - link to the Relay add-on
+#   $attrs (string) - link attributes
+first-time-user-email-how-item-1-subhead-2-html = Tieši { -brand-name-firefox } pārlūkā, izmantojot <a href="{ $url }" { $attrs }>{ -brand-name-relay } pievienojumprogrammu</a> vai no sava informācijas paneļa.
+first-time-user-email-how-item-1-subhead-text-2 = Tieši { -brand-name-firefox } pārlūkā, ar { -brand-name-relay } pievienojumprogrammu vai no sava informācijas paneļa.
+first-time-user-email-how-item-2-header-2 = Pārsūtiet vēlamos epastus
+first-time-user-email-how-item-2-subhead-2 = Sūtītāji nekad neredz jūsu īsto adresi. Turpiniet izmantot masku, lai paslēptu savu īsto epastu vai bloķētu saņemtos epastus.
 # Variables
 #   $url (string) - link to support center
 #   $attrs (string) - link attributes
