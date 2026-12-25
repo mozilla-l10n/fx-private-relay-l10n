@@ -20,6 +20,8 @@ bundle-banner-header-2 = Tikai ierobežotu laiku: { -brand-name-relay-premium } 
 # Variables:
 #   $savings (string) - the percentage saved (including % symbol) for a given plan. Examples: 50%, 70%
 bundle-banner-body-3 = { -brand-name-mozilla-vpn } aizsargā jūs no izsekošanas un novērošanas, kamēr spēlējat spēles, veicat bankas darbības tiešsaistē vai veicat darbu. Pievienojiet to { -brand-name-firefox-relay }, lai saņemtu { $savings } atlaidi.
+bundle-banner-plan-header-2 = Jūsu 1 gada plāns ietver:
+bundle-banner-plan-modules-email-masking = Epasta aizsegšana
 
 ## PRICING MATRIX SECTION
 
