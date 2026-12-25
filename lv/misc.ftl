@@ -188,15 +188,22 @@ manage-your-masks = Pārvaldiet savas aizsegus
 
 first-time-user-email-welcome = Laipni lūdzam { -brand-name-firefox-relay }!
 first-time-user-email-preheader = Epasta aizsegšana jūsu identitātes aizsardzībai
+first-time-user-email-welcome-subhead = Jūsu epasta adrese var tikt izmantota, lai izsekotu jūs tiešsaistē — mēs esam šeit, lai palīdzētu tam pielikt punktu.
 first-time-user-email-hero-primary-text = Kā { -brand-name-firefox } lietotājs, jūs bez maksas saņemat 5 epasta aizsegus. Izmantojiet tos, lai paslēptu savu īsto epasta adresi, aizsargātu savu identitāti un pārsūtītu uz savu iesūtni tikai tos epastus, kurus vēlaties.
 first-time-user-email-hero-secondary-text = Pārvaldiet visas savas aizsegus no sava { -brand-name-relay } informācijas paneļa.
+first-time-user-email-hero-cta = Skatīt savu informācijas paneli
+first-time-user-email-cta-dashboard-button = Iemācieties lietot { -brand-name-relay }
 
 ## Email sent to people onboarding that receive their first forwarded email.
 
+our-promise-header = Mūsu solījums jums
 our-promise-content = { -brand-name-relay } epasta aizsegs pārsūta uz jūsu epasta iesūtni visus ziņojumus, kas nosūtīti uz šo epasta masku, neatklājot sūtītājam jūsu īsto epasta adresi.
+what-can-you-do-with-relay-title = Ko var darīt ar { -brand-name-firefox-relay }?
+what-can-you-do-with-relay-point-one = Saņemiet epastus, neatklājot sūtītājiem savu īsto epasta adresi
 # Variables
 #   $attrs (anchor tag attributes) - Includes the href (url string) which points to the relay extension add-on page.
 what-can-you-do-with-relay-point-one-subpoint-html = Vienkārši kopīgojiet epasta aizsegu. Epasta aizsegs pārsūtīs epastus uz jūsu iesūtni. Aizsegu varat izveidot tieši vietnē { -brand-name-firefox }, izmantojot paplašinājumu <a { $attrs }>{ -brand-name-relay }</a> vai savā { -brand-name-relay } informācijas panelī.
+what-can-you-do-with-relay-point-two = Neļaujiet tīmekļa vietnēm un surogātpasta izplatītājiem viegli izsekot jūsu identitāti
 what-can-you-do-with-relay-point-two-subpoint = Epasta izsekotāji mūsdienās ir visur. { -brand-name-relay } e-pasta aizsegs palīdz jums likt tiem minēt.
 what-can-you-do-with-relay-point-three = Bloķējiet surogātpastu nokļūšanu savā iesūtnē un pat pilnībā izslēdziet aizsegu
 what-can-you-do-with-relay-point-three-subpoint = { -brand-name-relay } informācijas panelī varat izveidot aizsegus, apzīmēt tās, lai norādītu, kur tās lietojat, ieslēgt surogātpasta bloķēšanu un dzēst visas, kuras vairs nevēlaties.
