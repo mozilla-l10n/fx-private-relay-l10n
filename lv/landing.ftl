@@ -63,12 +63,70 @@ plan-matrix-feature-email-reply = Atbildēt uz epastiem anonīmi
 plan-matrix-feature-phone-mask = Tālruņa numura aizsegs jūsu īstā numura aizsardzībai
 plan-matrix-feature-vpn = { -brand-name-vpn } aizsardzība ar <vpn-logo>{ -brand-name-mozilla-vpn }</vpn-logo>
 plan-matrix-feature-list-email-masks-unlimited = Neierobežots epasta aizsegu skaits
+plan-matrix-feature-mobile-email-masks = Epasta aizsegi
+plan-matrix-feature-mobile-browser-extension = Pārlūka paplašinājums
+plan-matrix-feature-mobile-email-tracker-removal = Noņemt epasta izsekotājus
 plan-matrix-feature-mobile-promo-email-blocking = Liegt reklāmu e-pasta ziņojumus
+plan-matrix-feature-mobile-email-subdomain = Unikāls { -brand-name-relay } epasta domēns
+plan-matrix-feature-mobile-email-reply = Atbildēt uz epastiem anonīmi
+plan-matrix-feature-mobile-phone-mask = Aizsargājiet savu īsto tālruņa numuru
+plan-matrix-feature-mobile-vpn = Piekļuve <vpn-logo>{ -brand-name-mozilla-vpn } </vpn-logo>
+plan-matrix-heading-price = Cena
+plan-matrix-feature-count-unlimited = Neierobežots
+plan-matrix-feature-included = Iekļauts
+plan-matrix-feature-not-included = Nav iekļauts
+plan-matrix-price-free = Bezmaksas
+# Variables:
+#   $monthly_price (string) - the monthly cost (including currency symbol) for a given plan. Examples: $0.99, 0,99 €
+plan-matrix-price-monthly-calculated = { $monthly_price }/mēn.
+plan-matrix-price-period-yearly = Katru gadu
+plan-matrix-price-period-monthly = Mēneša
+plan-matrix-price-period-yearly-footnote-1 = Rēķins tiek izrakstīts katru gadu
+plan-matrix-price-period-monthly-footnote-1 = Rēķins tiek izrakstīts katru mēnesi
+# Variables:
+#   $savings (string) - the percentage saved (including % symbol) for a given plan. Examples: 40%, 70%
+plan-matrix-price-vpn-discount-promo = <span>Ietaupiet { $savings } </span> par parasto { -brand-name-vpn } cenu
+plan-matrix-sign-up = Reģistrēties
+plan-matrix-get-relay-cta = Iegūt { -brand-name-relay }
+plan-matrix-join-waitlist = Pievienojies gaidīšanas sarakstam
+plan-matrix-your-plan = Jūsu plāns
+highlighted-features-section-unlimited-masks-headline = Izveidojiet neierobežotu epasta masku skaitu
+# Variables:
+#   $mask_limit (number) - the number of masks included with a particular plan
+highlighted-features-section-unlimited-masks-body-2 =
+    Ikviens bez maksas saņem { $mask_limit } epasta aizsegu.
+    Taču ar { -brand-name-relay-premium } jūs varat ģenerēt tik daudz aizsegu, cik nepieciešams, lai aizsargātu savu epastu no surogātpasta izplatītājiem, hakeriem, datu noplūdes un tiešsaistes izsekotājiem.
+highlighted-features-section-masks-on-the-go-headline = Izveidojiet maskas acumirklī, atrodoties ceļā
+# Variables:
+#   $mozmail (string): domain used by Relay masks (mozmail.com)
+highlighted-features-section-masks-on-the-go-body-2 =
+    { -brand-name-relay-premium } piešķir jums unikālu { -brand-name-relay } epasta domēnu, lai jūs varētu acumirklī
+    izveidot jaunas maskas jebkur, kur atrodaties. Vienkārši pievienojiet jebkuru vārdu vai frāzi pirms @ simbola. Restorānā? Izmantojiet restaurant@yourdomain.{ $mozmail }.
+    
+    Iepērkaties? Izmēģiniet shop@yourdomain.{ $mozmail }.
+highlighted-features-section-replying-headline = Atbildēt uz epastiem un īsziņām anonīmi
+highlighted-features-section-replying-body-2 = { -brand-name-relay-premium } ļauj atbildēt uz epastiem no jūsu maskētā epasta konta, lai sūtītāji nekad neuzzinātu jūsu īsto epasta adresi. Izmantojot tālruņa maskēšanu, varat atbildēt uz īsziņām no sava maskētā tālruņa numura, lai aizsargātu savu īsto numuru.
 highlighted-features-section-block-promotions-headline = Liegt reklāmu e-pasta ziņojumus
+highlighted-features-section-block-promotions-body-2 = Ar { -brand-name-relay-premium } varat bloķēt reklāmas epastu nonākšanu jūsu iesūtnē, vienlaikus joprojām saņemot epastus, piemēram, kvītis vai piegādes informāciju.
+highlighted-features-section-remove-trackers-headline = Noņemt epasta izsekotājus
+highlighted-features-section-remove-trackers-body-2 = { -brand-name-relay } var noņemt izplatītus epasta izsekotājus no visiem jums pārsūtītajiem epastiem, palīdzot jums palikt neredzamam izsekotājiem un reklāmdevējiem.
 
 ## REVIEWS SECTION
 
 landing-reviews-add-ons = Papildinājumi
+landing-reviews-logo-title = { -brand-name-firefox-browser }
+# Do not localize addons.mozilla.org
+landing-reviews-details-source = Avots: addons.mozilla.org
+# This string is displayed in a smaller font under a big number representing the average review score (e.g. "4.2").
+# Review count will stand for the total number of reviews at a given time (e.g. "328 reviews").
+landing-reviews-rating = no 5 ({ $review_count } atsauksmes)
+landing-reviews-show-next-button = rādīt nākamo atsauksmi
+landing-reviews-show-previous-button = rādīt iepriekšējo atsauksmi
+landing-review-anonymous-user = { -brand-name-firefox } lietotājs { $user_id }
+landing-review-user-one-review = Es ļoti novērtēju { -brand-name-mozilla } komandas radošumu un manas epasta adreses anonimizācijas vienkāršošanu. Šis ir lielisks paplašinājums, es to ļoti iesaku tiem, kas apzinās privātumu!
+landing-review-user-two-review = Vienkāršs rīks, lai atbrīvotos no surogātpasta jūsu epasta ID vai izvairītos no tā.
+landing-review-user-three-review = Man ļoti patīk šis paplašinājums! Ļoti vienkāršs, bet jaudīgs, un integrācija ar pārlūku ir lieliska.
+landing-review-user-four-review-list-1 = Sniedz sirdsmieru, sērfojot internetā.
 
 ## FAQ SECTION
 
