@@ -5,6 +5,7 @@
 
 ## Modal for generating a custom mask
 
+modal-custom-alias-picker-tip = Padoms. Lai jebkurā laikā izveidotu pielāgotu aizsegu, izveidojiet to uzreiz. Ja izmantosiet savu { -brand-name-relay } domēnu, tas darbosies, pat ja vispirms to šeit neģenerējāt.
 popover-custom-alias-explainer-promotional-block-checkbox-label = Sākt aizturēt reklāmas un piedāvājumus saturošus e-pasta ziņojumus
 modal-delete-warning-upgrade-2 =
     Ja izmanto šo e-pasta aizsegu, lai pieteiktos sev būtiskās vietnēs,
