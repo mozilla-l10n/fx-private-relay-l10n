@@ -29,3 +29,22 @@ nav-sign-out = Izrakstīties
 nav-contact = Kontakti
 nav-menu-mobile = Mobilā izvēlne
 fx-desktop-2 = { -brand-name-firefox } darbvirsmai
+fx-mobile-2 = { -brand-name-firefox } mobilajām ierīcēm
+
+## Footer
+
+nav-footer-privacy = Privātums
+nav-footer-relay-terms = { -brand-name-relay } Noteikumi
+logo-mozilla-alt = { -brand-name-mozilla }
+
+## Bento Menu
+
+bento-button-title = { -brand-name-firefox } lietotnes un pakalpojumi
+fx-makes-tech = { -brand-name-firefox } ir tehnoloģija, kas cīnās par jūsu privātumu tiešsaistē.
+made-by-mozilla = Izgatavojis { -brand-name-mozilla }
+fx-desktop = { -brand-name-firefox-browser } galda datoriem
+fx-mobile = { -brand-name-firefox-browser } mobilajām ierīcēm
+fx-solo-ai = { -brand-name-solo-ai }
+moz-monitor = { -brand-name-mozilla-monitor }
+fx-pocket = { -brand-name-pocket }
+fx-vpn = { -brand-name-mozilla-vpn }
