@@ -127,7 +127,22 @@ landing-review-user-one-review = Es ļoti novērtēju { -brand-name-mozilla } ko
 landing-review-user-two-review = Vienkāršs rīks, lai atbrīvotos no surogātpasta jūsu epasta ID vai izvairītos no tā.
 landing-review-user-three-review = Man ļoti patīk šis paplašinājums! Ļoti vienkāršs, bet jaudīgs, un integrācija ar pārlūku ir lieliska.
 landing-review-user-four-review-list-1 = Sniedz sirdsmieru, sērfojot internetā.
+landing-review-user-four-review-list-2 = Aizsargā personas identitāti no izsekotājiem, ģenerējot aizstājvārdus, ja dažādu iemeslu dēļ nevēlaties kopīgot īsto epasta adresi.
+landing-review-user-four-review-list-3 = Epasta iesūtnes dati ir drošībā { -brand-name-firefox-relay } rokās.
+landing-review-user-four-review-list-4 = { -brand-name-firefox-relay } darbojas brīnumus, pamēģiniet!!!
+
+## HIGHLIGHTED FEATURES SECTION
+
+highlighted-features-section-title = Drošas, vienkāršas funkcijas, kas palīdz aizsargāt jūsu identitāti
+highlighted-features-section-bottom-title = Aizsargājiet savu identitāti (un iesūtni) ar { -brand-name-firefox-relay }
+highlighted-features-section-bottom-cta = Sākt darbu
+highlighted-features-section-new-item = Jaunums!
 
 ## FAQ SECTION
 
 landing-faq-headline = Izplatītākie jautājumi par { -brand-name-firefox-relay }
+landing-faq-cta = Skatiet vairāk bieži uzdoto jautājumu par { -brand-name-firefox-relay }
+
+## Premium promo page
+
+premium-promo-hero-headline = Atvieglojiet iesūtnes aizsardzību ar { -brand-name-firefox-relay-premium }

@@ -7,7 +7,25 @@
 
 nav-profile-sign-in = Pieteikties
 nav-profile-sign-out-confirm = Vai tiešām izrakstīties?
+# This is only visible to Premium users.
+nav-profile-contact = Sazinieties ar mums
+# This is only visible to Premium users.
+nav-profile-contact-tooltip = Sazinieties ar mums par { -brand-name-relay-premium }
+# Deprecated
+nav-profile-image-alt = { -brand-name-firefox-account(capitalization: "uppercase") } Avatar
+nav-profile-image-alt-v2 = konta avatārs
+nav-duo-description = Pārslēgt informācijas paneļus
+nav-duo-email-mask-alt = Epasta aizsegi
+nav-duo-phone-mask-alt = Tālruņu aizsegi
 
 ## Mobile menu text
 
+menu-upgrade-button = Jaunināt
+menu-toggle-open = Atvērt izvēlni
+menu-toggle-close = Aizvērt izvēlni
+nav-settings = Iestatījumi
 nav-support = Palīdzība un atbalsts
+nav-sign-out = Izrakstīties
+nav-contact = Kontakti
+nav-menu-mobile = Mobilā izvēlne
+fx-desktop-2 = { -brand-name-firefox } darbvirsmai
