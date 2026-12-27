@@ -148,3 +148,27 @@ landing-faq-cta = Skatiet vairāk bieži uzdoto jautājumu par { -brand-name-fir
 premium-promo-hero-headline = Atvieglojiet iesūtnes aizsardzību ar { -brand-name-firefox-relay-premium }
 premium-promo-hero-body-3 = Ar { -brand-name-firefox-relay-premium } jūs saņemat neierobežotu skaitu pielāgotu epasta aizsegu, kas pārsūta tikai vēlamās epasta vēstules uz jūsu patieso epasta adresi.
 premium-promo-hero-cta = Uzlabo tagad
+premium-promo-availability-warning-4 = { -brand-name-relay-premium } ir pieejams Austrijā, Bulgārijā, Beļģijā, Kanādā, Horvātijā, Kiprā, Čehijā, Dānijā, Igaunijā, Somijā, Francijā, Vācijā, Grieķijā, Ungārijā, Īrijā, Itālijā, Latvijā, Lietuvā, Luksemburgā, Malaizijā, Maltā, Nīderlandē, Jaunzēlandē, Polijā, Portugālē, Rumānijā, Singapūrā, Slovākijā, Slovēnijā, Spānijā, Zviedrijā, Šveicē, Apvienotajā Karalistē un Amerikas Savienotajās Valstīs.
+
+## The Premium waitlist page
+
+waitlist-heading-2 = Pievienojieties { -brand-name-relay-premium } gaidīšanas sarakstam
+waitlist-heading-phone = Pievienojieties { -brand-name-relay } tālruņa aizsegšanas gaidīšanas sarakstam
+waitlist-heading-bundle = Pievienojieties { -brand-name-relay } + { -brand-name-vpn } komplekta gaidīšanas sarakstam
+waitlist-lead-2 = Mēs jūs informēsim, kad { -brand-name-relay-premium } būs pieejams jūsu reģionā.
+waitlist-lead-phone = Mēs jūs informēsim, kad jūsu reģionā būs pieejama tālruņu aizsegšana.
+waitlist-lead-bundle = Mēs jūs informēsim, kad savā reģionā varēsiet iegūt { -brand-name-relay-premium } un { -brand-name-mozilla-vpn } ar atlaidi.
+waitlist-control-required = Obligāts
+waitlist-control-email-label = Kāda ir Tava epasta adrese?
+# Please only translate `yourname`; example.com is an actual example domain that is safe to use.
+waitlist-control-email-placeholder = yourname@example.com
+waitlist-control-country-label-2 = Kurā valstī vai reģionā jūs dzīvojat?
+waitlist-control-locale-label = Izvēlieties vēlamo valodu.
+waitlist-submit-label-2 = Pievienojies gaidīšanas sarakstam
+waitlist-privacy-policy-agree-2 = Noklikšķinot uz “{ waitlist-submit-label-2 }”, jūs piekrītat mūsu <a>Privātuma politikai</a>.
+waitlist-privacy-policy-use = Jūsu informācija tiks izmantota tikai, lai informētu jūs par { -brand-name-firefox-relay-premium } pieejamību.
+waitlist-privacy-policy-use-phone = Jūsu informācija tiks izmantota tikai, lai paziņotu jums, kad jūsu reģionā būs pieejama tālruņu aizsegšana.
+waitlist-privacy-policy-use-bundle = Jūsu informācija tiks izmantota tikai, lai informētu jūs par { -brand-name-relay } + { -brand-name-vpn } pakotnes pieejamību.
+waitlist-subscribe-success = Jūs esat sarakstā! Tiklīdz { -brand-name-firefox-relay-premium } būs pieejams jūsu reģionā, mēs jums nosūtīsim epastu.
+waitlist-subscribe-error-connection = Pievienojot jūs gaidīšanas sarakstam, radās kļūda. Lūdzu, pārbaudiet savienojumu un mēģiniet vēlreiz.
+waitlist-subscribe-error-unknown = Pievienojot jūs gaidīšanas sarakstam, radās kļūda. Lūdzu, mēģiniet vēlreiz.

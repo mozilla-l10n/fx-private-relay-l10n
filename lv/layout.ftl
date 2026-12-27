@@ -3,8 +3,21 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Meta Data
+
+meta-title = { -brand-name-firefox-relay }
+meta-description-2 = { -brand-name-firefox-relay } ļauj ērti izveidot epasta aizsegus, kas pārsūta ziņojumus uz jūsu īsto iesūtni. Izmantojiet tos, lai pasargātu savus tiešsaistes kontus no hakeriem un nevēlamiem ziņojumiem.
+# When there is an icon indicating that a link opens in a new tab, this is the text that screen readers will read.
+common-link-newtab-alt = (Atveras jaunā cilnē)
+
 ## Header
 
+logo-alt = { -brand-name-firefox-relay }
+logo-premium-alt = { -brand-name-firefox-relay-premium }
+nav-menu = Izvēlne
+nav-home = Sākums
+nav-email-dashboard = E-pasta aizsegi
+nav-phone-dashboard = Tālruņa aizsegi
 nav-profile-sign-in = Pieteikties
 nav-profile-sign-out-confirm = Vai tiešām izrakstīties?
 # This is only visible to Premium users.
