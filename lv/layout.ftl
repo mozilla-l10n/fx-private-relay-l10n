@@ -18,8 +18,19 @@ nav-menu = Izvēlne
 nav-home = Sākums
 nav-email-dashboard = E-pasta aizsegi
 nav-phone-dashboard = Tālruņa aizsegi
+label-open-menu = Atvērt izvēlni
+avatar-tooltip = Profils
+# FAQ stands for Frequently Asked Questions. The intent of this page is to answer commonly asked questions.
+nav-faq = BUJ
 nav-profile-sign-in = Pieteikties
+nav-profile-sign-up = Reģistrēties
+nav-profile-manage-account = Pārvaldīt savu kontu
+nav-profile-sign-out = Izrakstīties
 nav-profile-sign-out-confirm = Vai tiešām izrakstīties?
+nav-profile-settings = Iestatījumi
+nav-profile-settings-tooltip = Konfigurēt { -brand-name-firefox-relay }
+nav-profile-help = Palīdzība un atbalsts
+nav-profile-help-tooltip = Saņemiet palīdzību, izmantojot { -brand-name-relay }
 # This is only visible to Premium users.
 nav-profile-contact = Sazinieties ar mums
 # This is only visible to Premium users.

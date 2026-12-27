@@ -6,6 +6,19 @@
 ## Modal for generating a custom mask
 
 modal-custom-alias-picker-tip = Padoms. Lai jebkurā laikā izveidotu pielāgotu aizsegu, izveidojiet to uzreiz. Ja izmantosiet savu { -brand-name-relay } domēnu, tas darbosies, pat ja vispirms to šeit neģenerējāt.
+modal-custom-alias-picker-heading-2 = Izveidot jaunu pielāgotu aizsegu
+modal-custom-alias-picker-form-prefix-label-3 = Ievadiet tekstu, kas atrodas pirms simbola @:
+# This is shown in placeholder of the form field in which users can pick a custom mask prefix for their own subdomain,
+# as an example of what email addresses to use (e.g. `coffee@customdomain.mozmail.com`).
+modal-custom-alias-picker-form-prefix-placeholder-2 = @pielāgotsdomēns.mozmail.com
+modal-custom-alias-picker-form-prefix-spaces-warning = Epasta aizsegos nedrīkst izmantot atstarpes.
+modal-custom-alias-picker-form-prefix-invalid-warning = Epasta aizsegā drīkst izmantot tikai mazos burtus, ciparus un defises, un tas nedrīkst sākties vai beigties ar defisi.
+modal-custom-alias-picker-form-prefix-invalid-warning-2 = E-pasta aizsegos drīkst izmantot tikai mazos burtus, ciparus, punktus un defises, un tie nedrīkst sākties vai beigties ar punktu vai defisi.
+modal-custom-alias-picker-form-submit-label-2 = Izveidot aizsegu
+modal-custom-alias-picker-tip-redesign = Padoms. Lai izveidotu pielāgotu aizsegu, nepiesakoties pakalpojumā { -brand-name-relay }, savā { -brand-name-relay } epasta domēnā pirms @ vienkārši ierakstiet jebkuru vārdu vai frāzi. Tiklīdz uz šo adresi pirmoreiz tiks nosūtīts epasts, aizsegs tiks izveidots automātiski.
+modal-custom-alias-picker-form-prefix-placeholder-redesign = Ievadiet tekstu
+error-alias-picker-prefix-invalid-uppercase-letters = Nav lielo burtu
+error-alias-picker-prefix-invalid-symbols = Nav simbolu, izņemot punktus vai defises
 popover-custom-alias-explainer-promotional-block-checkbox-label = Sākt aizturēt reklāmas un piedāvājumus saturošus e-pasta ziņojumus
 modal-delete-warning-upgrade-2 =
     Ja izmanto šo e-pasta aizsegu, lai pieteiktos sev būtiskās vietnēs,
