@@ -146,3 +146,5 @@ landing-faq-cta = Skatiet vairāk bieži uzdoto jautājumu par { -brand-name-fir
 ## Premium promo page
 
 premium-promo-hero-headline = Atvieglojiet iesūtnes aizsardzību ar { -brand-name-firefox-relay-premium }
+premium-promo-hero-body-3 = Ar { -brand-name-firefox-relay-premium } jūs saņemat neierobežotu skaitu pielāgotu epasta aizsegu, kas pārsūta tikai vēlamās epasta vēstules uz jūsu patieso epasta adresi.
+premium-promo-hero-cta = Uzlabo tagad
