@@ -39,6 +39,7 @@ multi-part-onboarding-premium-email-domain-added = Jūsu epasta domēns:
 multi-part-onboarding-premium-add-extension-headline = Pievienojiet paplašinājumu { -brand-name-relay }
 multi-part-onboarding-premium-add-extension-feature-headline = Ar paplašinājumu { -brand-name-relay } jūs varat:
 multi-part-onboarding-premium-add-extension-feature-headline-create-any-site = Veidojiet jaunus { -brand-name-relay } aizsegus jebkurā tīmekļa vietnē
+multi-part-onboarding-premium-add-extension-feature-cta = Pievienot paplašinājumu { -brand-name-relay }
 
 ## Step 3 Relay Extension Added
 
