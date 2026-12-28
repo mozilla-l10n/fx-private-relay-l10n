@@ -54,8 +54,26 @@ profile-blocked-copy-2 = Ja šim aizsegam ieslēgsiet bloķēšanu, { -brand-nam
 profile-forwarded-copy-2 = { -brand-name-firefox-relay } pārsūtīs ziņojumus uz jūsu iesūtni, ja šim aizsegam izvēlēsieties pārsūtīšanu.
 profile-forwarded-note = Piezīme:
 profile-forwarded-note-copy = Epasti (ieskaitot pielikumus), kas lielāki par { email-size-limit }, pašlaik netiek atbalstīti un netiks pārsūtīti.
+profile-replies-tooltip = Varat atbildēt uz epasta ziņojumiem, kas saņemti ar šo aizsegu, un { -brand-name-firefox-relay } arī turpmāk aizsargās jūsu īsto epasta adresi.
 profile-stat-learn-more = Uzzināt vairāk
+profile-stat-learn-more-close = Aizvērt
+profile-stat-label-blocked = Bloķētie epasti
+profile-stat-label-forwarded = Pārsūtītie epasti
+profile-stat-label-aliases-used-2 = Izmantotās epasta maskas
+# This is displayed in small under a number in a large font indicating the number of trackers that have been removed from all emails sent to all of a user's masks
+profile-stat-label-trackers-removed = Izsekotāji noņemti
+profile-stat-label-trackers-learn-more-part1 = Iespējojot izsekotāja noņemšanu, no jūsu pārsūtītajiem epastiem tiks noņemti parastie epasta izsekotāji.
+profile-stat-label-trackers-learn-more-part2-2 = Svarīgi: Izsekotāju noņemšana var izraisīt epasta ziņojuma nederīgu izskatu, jo izsekotāji bieži atrodas attēlos un saitēs.
+profile-filter-search-placeholder-2 = Meklēt aizsegus
+profile-filter-category-button-label = Filtrēt redzamos aizsegus
+profile-filter-category-button-tooltip = Filtrēt aizsegus pēc apakšdomēna un/vai tā, vai tie pašlaik bloķē ienākošos epastus
 profile-filter-no-results = Atlasītajam neatbilst neviens aizsegs. <clear-button>Notīrīt visus atsijātājus.</clear-button>
+# Filter on Relay masks that are still active; i.e. that still forward received emails to your email address.
+profile-filter-category-option-active-masks = Aktīvie pārsūtīšanas aizsegi
+# Filter on Relay masks that are inactive; i.e. that do not forward received emails to your email address, but block them instead.
+profile-filter-category-option-disabled-masks = Bloķējošie aizsegi
+# Filter on Relay masks that block promotional emails. "Promo" is an English slang/shortened version of "Promotion".
+profile-filter-category-option-promo-blocking-masks = Reklāmas bloķēšanas aizsegi
 
 ## Mask Promotional Email Blocking (displayed on the profile page)
 
