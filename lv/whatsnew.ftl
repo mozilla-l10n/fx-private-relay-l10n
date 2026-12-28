@@ -2,7 +2,28 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+whatsnew-trigger-label = Jaunumi
+whatsnew-counter-label =
+    { $count ->
+        [one] 1 jauns paziņojums.
+        [zero] { $count } jauni paziņojumi.
+       *[other] { $count } jauni paziņojumi.
+    }
+whatsnew-close-label = Aizvērt
+whatsnew-tab-new-label = Jaunumi
+whatsnew-tab-archive-label = Vēsture
+whatsnew-footer-clear-all-label = Notīrīt visu
+whatsnew-footer-back-label = Atpakaļ
 whatsnew-empty-message = Noteikti atgriezies šeit vēl — mēs vienmēr darbojamies pie lieliskā jaunām iespējām, la padarītu { -brand-name-relay } vēl labāku!
+whatsnew-feature-size-limit-heading = Pielikuma izmēra palielināšana
+# A preview of the full content of `whatsnew-feature-size-limit-description`.
+# Try to keep this string short, not longer than the English version.
+whatsnew-feature-size-limit-snippet = { -brand-name-firefox-relay } tagad var pārsūtīt epastus līdz 25 MB, ieskaitot…
+whatsnew-feature-size-limit-description = { -brand-name-firefox-relay } tagad var pārsūtīt epastus līdz 25 MB, ieskaitot pielikumus.
+# A preview of the full content of `whatsnew-feature-size-limit-description-var`.
+# Try to keep this string short, not longer than the English version.
+whatsnew-feature-size-limit-snippet-var = { -brand-name-firefox-relay } tagad var pārsūtīt epastus līdz { email-size-limit }, ieskaitot…
+whatsnew-feature-size-limit-description-var = { -brand-name-firefox-relay } tagad var pārsūtīt epastus līdz { email-size-limit }, ieskaitot pielikumus.
 whatsnew-feature-sign-back-in-heading = Piesakieties vēlreiz ar saviem aizstājvārdiem
 # A preview of the full content of `whatsnew-feature-sign-back-in-description`.
 # Try to keep this string short, not longer than the English version.

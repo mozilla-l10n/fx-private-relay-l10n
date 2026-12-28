@@ -118,3 +118,9 @@ profile-promo-email-blocking-description-promotionals-locked-close = Aizvērt
 # Variables:
 # $limit (number) - the current limit of free masks you can create.
 profile-maxed-aliases-tooltip = Tu esi izmantojis visus { $limit } aizsegus. Vari tos izmantot atkārtoti, bet visdrošāk ir katram kontam izmantot savu aizsegu.
+profile-maxed-aliases-with-phone-header = Iegūstiet maksimālu epasta un tālruņa aizsardzību
+profile-maxed-aliases-without-phone-header = Maksimāli palieliniet sava { -brand-name-relay } epasta aizsardzību
+profile-maxed-aliases-with-phone-description = Savā bezmaksas { -brand-name-relay } kontā esat sasniedzis { $limit } aizsegu ierobežojumu. Pārejiet uz { -brand-name-relay-premium }, lai iegūtu neierobežotu epasta aizsegu skaitu un iespēju aizsargāt savu tālruņa numuru.
+profile-maxed-aliases-without-phone-description = Savā bezmaksas { -brand-name-relay } kontā esat sasniedzis { $limit } aizsegu ierobežojumu. Pārejiet uz { -brand-name-relay-premium }, lai varētu izmantot neierobežotu skaitu epasta aizsegu.
+profile-maxed-aliases-cta = Uzlabo uz { -brand-name-premium }
+profile-label-set-your-custom-domain-free-user = Iegūstiet savu epasta domēnu ar { -brand-name-premium }
