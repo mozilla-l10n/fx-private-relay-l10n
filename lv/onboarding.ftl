@@ -43,6 +43,9 @@ multi-part-onboarding-premium-add-extension-feature-cta = Pievienot paplašināj
 
 ## Step 3 Relay Extension Added
 
+multi-part-onboarding-premium-extension-added = Paplašinājums { -brand-name-relay } pievienots!
+multi-part-onboarding-premium-added-extension-body = Jums vairs nebūs jāpiesakās pakalpojumā { -brand-name-relay }, lai ģenerētu jaunu masku — vienkārši meklējiet retranslācijas ikonu, kad vietnes pieprasa jūsu epasta adresi.
+multi-part-onboarding-premium-extension-button-dashboard = Dodieties uz vadības paneli
 multi-part-onboarding-skip = Izlaist, vēlāk iestatīšu
 multi-part-onboarding-skip-download-extension = Izlaist, paplašinājumu lejupielādēšu vēlāk
 multi-part-onboarding-continue = Turpināt
