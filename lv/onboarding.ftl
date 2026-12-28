@@ -39,6 +39,7 @@ multi-part-onboarding-premium-email-domain-added = Jūsu epasta domēns:
 multi-part-onboarding-premium-add-extension-headline = Pievienojiet paplašinājumu { -brand-name-relay }
 multi-part-onboarding-premium-add-extension-feature-headline = Ar paplašinājumu { -brand-name-relay } jūs varat:
 multi-part-onboarding-premium-add-extension-feature-headline-create-any-site = Veidojiet jaunus { -brand-name-relay } aizsegus jebkurā tīmekļa vietnē
+multi-part-onboarding-premium-add-extension-feature-body = Ar { -brand-name-relay } paplašinājumu varat uzreiz izveidot jaunus aizsegus, kad vietnes pieprasa jūsu epasta adresi — tikai atrodiet { -brand-name-relay } ikonu.
 multi-part-onboarding-premium-add-extension-feature-cta = Pievienot paplašinājumu { -brand-name-relay }
 
 ## Step 3 Relay Extension Added
@@ -49,3 +50,11 @@ multi-part-onboarding-premium-extension-button-dashboard = Dodieties uz vadības
 multi-part-onboarding-skip = Izlaist, vēlāk iestatīšu
 multi-part-onboarding-skip-download-extension = Izlaist, paplašinājumu lejupielādēšu vēlāk
 multi-part-onboarding-continue = Turpināt
+
+## Step 3 Mobile Reply to Emails
+
+multi-part-onboarding-reply-headline = Atbildēt uz jūsu epastiem
+onboarding-premium-title-detail = Ar { -brand-name-firefox-relay-premium } jūs varat:
+onboarding-premium-reply-description-2 = Jāatbild uz epastiem, kas nosūtīti uz aizsegu? Vienkārši atbildiet kā parasti — aizsegs joprojām aizsargās jūsu epasta adresi.
+multi-part-onboarding-premium-reply-description = Atbildiet uz epastiem, neatklājot savu īsto adresi
+multi-part-onboarding-step-counter = Solis { $step } no { $max }
