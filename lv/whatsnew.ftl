@@ -48,3 +48,26 @@ whatsnew-feature-firefox-integration-heading = { -brand-name-relay } tagad ir pi
 # A preview of the full content of `whatsnew-feature-firefox-integration-description`.
 # Try to keep this string short, not longer than the English version.
 whatsnew-feature-firefox-integration-snippet = Aizsargāt epastu nu ir vieglāk. Tagad varat izveidot…
+whatsnew-feature-firefox-integration-description = Aizsargāt savu epastu tagad ir vēl vienkāršāk. Jaunus { -brand-name-relay } epasta aizsegus varat izveidot tieši { -brand-name-firefox } paroļu pārvaldniekā datorā.
+whatsnew-feature-mailing-list-heading = Saņemiet palīdzību privātuma aizsardzībai
+# A preview of the full content of `whatsnew-feature-mailing-list-description`.
+# Try to keep this string short, not longer than the English version.
+whatsnew-feature-mailing-list-snippet = Nav viegli sekot līdzi jaunākajiem privātuma un drošības padomiem…
+whatsnew-feature-mailing-list-description = Nav viegli sekot līdzi jaunākajiem privātuma un drošības padomiem un paradumiem. Tāpēc mēs sākām izdot informatīvo biļetenu, lai palīdzētu jums padarīt savu dzīvi tiešsaistē drošāku.
+whatsnew-feature-mailing-list-cta = Abonēt jaunumus
+whatsnew-feature-premium-expansion-eu-heading = Tagad pieejams neierobežots aizsegu skaits
+# A preview of the full content of `whatsnew-feature-premium-expansion-eu-description`.
+# Try to keep this string short, not longer than the English version.
+whatsnew-feature-premium-expansion-eu-snippet = { -brand-name-firefox-relay-premium } tagad ir pieejams jūsu valstī…
+whatsnew-feature-premium-expansion-eu-description = { -brand-name-firefox-relay-premium } tagad ir pieejams arī jūsu valstī. Aizsargājiet savu iesūtni ar neierobežotu skaitu epasta aizsegu un iegūstiet unikālu { -brand-name-relay } epasta domēnu, lai ērti un droši veidotu aizsegus, lai kur jūs atrastos.
+whatsnew-feature-premium-expansion-eu-cta = Iegūstiet { -brand-name-relay-premium }
+# A preview of the full content of `whatsnew-holiday-promo-2023-news-content-description`.
+# Try to keep this string short, not longer than the English version.
+whatsnew-holiday-promo-2023-news-snippet = Šajos svētkos saņemiet 20 % atlaidi { -brand-name-relay-premium } gada abonementam.
+whatsnew-holiday-promo-2023-news-heading = Saņemiet 20% atlaidi { -brand-name-relay-premium }
+# DO NOT translate the promo code "HOLIDAY20" in this string.
+whatsnew-holiday-promo-2023-news-content-description = Šajā svētku sezonā saņemiet 20 % atlaidi no { -brand-name-relay-premium } 1 gada abonementa cenas. Vienkārši ievadiet reklāmas kodu “HOLIDAY20” norēķinoties. Piedāvājums beidzas 2023. gada 31. decembrī.
+whatsnew-holiday-promo-2023-cta = Saņemiet { -brand-name-relay-premium } abonementu uz 1 gadu
+whatsnew-feature-mask-expansion-heading = 50 e-pasta aizsegi bez maksas
+whatsnew-feature-mask-expansion-snippet = Tagad jums ir pieejami 50 bezmaksas aizsegi (iepriekš 5). Izmantojiet katram kontam savu aizsegu, lai neatklātu savu īsto e-pasta adresi.
+whatsnew-feature-mask-expansion-cta = Iegūt epasta aizsegus

@@ -74,8 +74,47 @@ profile-filter-category-option-active-masks = Aktīvie pārsūtīšanas aizsegi
 profile-filter-category-option-disabled-masks = Bloķējošie aizsegi
 # Filter on Relay masks that block promotional emails. "Promo" is an English slang/shortened version of "Promotion".
 profile-filter-category-option-promo-blocking-masks = Reklāmas bloķēšanas aizsegi
+# Filter on Relay masks that have a random name (<gibberish>@mozmail.com).
+profile-filter-category-option-random-masks = Nejauši aizsegi
+# Filter on Relay masks that have a user-chosen name (<user-chosen name>@<user-chosen subdomain>.mozmail.com).
+profile-filter-category-option-custom-masks = Pielāgoti aizsegi
+# This is a button that, when clicked, will open a tooltip with profile-indicator-tracker-removal-tooltip ("Currently removing email trackers").
+profile-indicator-tracker-removal-alt = Sekotāja noņemšanas statuss
+profile-indicator-tracker-removal-tooltip = Pašlaik tiek noņemti epasta sekotāji
 
 ## Mask Promotional Email Blocking (displayed on the profile page)
 
+profile-promo-email-blocking-title = Kādus epastus vēlaties bloķēt?
+# Block all emails sent to a speciic mask
+profile-promo-email-blocking-option-all = Visi
+# Block promotional emails sent to a speciic mask
+profile-promo-email-blocking-option-promotions = Reklāmas epasti
+# Allow/forward all emails sent to a speciic mask
+profile-promo-email-blocking-option-none = Nav
+profile-promo-email-blocking-description-all-2 = { -brand-name-relay } bloķē visus epastus, kas nosūtīti uz šo masku.
+profile-promo-email-blocking-description-promotionals = { -brand-name-relay } mēģinās bloķēt reklāmas epastus, vienlaikus pārsūtot epastus, piemēram, kvītis un piegādes informāciju.
+# Deprecated
+profile-promo-email-blocking-description-none-2 = { -brand-name-relay } nebloķē epastus šai maskai.
+profile-promo-email-blocking-description-none-3 = Visi uz šo masku nosūtītie epasti tiks pārsūtīti uz jūsu īsto adresi.
+# Deprecated
+profile-promo-email-blocking-label-promotionals = Bloķēt reklāmas
+# Let's the user know we are blocking promotional emails
+profile-promo-email-blocking-label-promotionals-2 = Reklāmas epastu bloķēšana
 # Deprecated
 profile-promo-email-blocking-label-none = Liegt visu
+profile-promo-email-blocking-label-none-2 = Visu epasta ziņojumu bloķēšana
+# Deprecated
+profile-promo-email-blocking-label-forwarding = { profile-label-forwarding }
+profile-promo-email-blocking-label-forwarding-2 = Visu epasta ziņojumu pārsūtīšana
+profile-promo-email-blocking-option-promotionals-premiumonly-marker = (tikai { -brand-name-premium })
+profile-promo-email-blocking-description-promotionals-locked-label = Pieejams { -brand-name-relay-premium } abonentiem
+profile-promo-email-blocking-description-promotionals-locked-cta = Uzlabot tagad
+profile-promo-email-blocking-description-promotionals-locked-waitlist-cta = Pievienojieties { -brand-name-relay-premium } gaidīšanas sarakstam
+profile-promo-email-blocking-description-promotionals-locked-close = Aizvērt
+
+## Free Mask Limit Upsell (displayed on the profile page)
+
+# Mask limit has been reached. 
+# Variables:
+# $limit (number) - the current limit of free masks you can create.
+profile-maxed-aliases-tooltip = Tu esi izmantojis visus { $limit } aizsegus. Vari tos izmantot atkārtoti, bet visdrošāk ir katram kontam izmantot savu aizsegu.
