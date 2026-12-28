@@ -146,7 +146,7 @@ landing-faq-cta = Skatiet vairāk bieži uzdoto jautājumu par { -brand-name-fir
 ## Premium promo page
 
 premium-promo-hero-headline = Atvieglojiet iesūtnes aizsardzību ar { -brand-name-firefox-relay-premium }
-premium-promo-hero-body-3 = Ar { -brand-name-firefox-relay-premium } jūs saņemat neierobežotu skaitu pielāgotu epasta aizsegu, kas pārsūta tikai vēlamās epasta vēstules uz jūsu patieso epasta adresi.
+premium-promo-hero-body-3 = Ar { -brand-name-firefox-relay-premium } Tu iegūsti neierobežotu skaitu pielāgotu e-pasta aizsegu, kas pārsūta tikai vēlamos e-pasta ziņojumus uz Tavu īsto e-pasta adresi.
 premium-promo-hero-cta = Uzlabo tagad
 premium-promo-availability-warning-4 = { -brand-name-relay-premium } ir pieejams Austrijā, Bulgārijā, Beļģijā, Kanādā, Horvātijā, Kiprā, Čehijā, Dānijā, Igaunijā, Somijā, Francijā, Vācijā, Grieķijā, Ungārijā, Īrijā, Itālijā, Latvijā, Lietuvā, Luksemburgā, Malaizijā, Maltā, Nīderlandē, Jaunzēlandē, Polijā, Portugālē, Rumānijā, Singapūrā, Slovākijā, Slovēnijā, Spānijā, Zviedrijā, Šveicē, Apvienotajā Karalistē un Amerikas Savienotajās Valstīs.
 
