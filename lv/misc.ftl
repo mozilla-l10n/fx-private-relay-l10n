@@ -106,6 +106,31 @@ contains-tracker-warning-title = Vai joprojām vēlaties skatīt saiti?
 contains-tracker-warning-description = Brīdinājums: šīs saites atvēršana nosūtīs informāciju par Tevi nosūtītājam
 contains-tracker-warning-view-link-cta = Jā, skatīt saiti
 contains-tracker-faq-section-title = Bieži uzdotie jautājumi par e-pasta izsekotājiem
+# Time remaining until Relay Premium's introductory pricing is no longer available.
+# This will not be shown anymore once the time runs out.
+# Variables:
+#   $remaining_days (number) - The number of days before the countdown stops
+#   $remaining_hours (number) - The number of hours (in addition to $remaining_days) before the countdown stops
+offer-countdown-timer-alt =
+    { $remaining_days ->
+        [0]
+            { $remaining_hours ->
+                [1] Atlikusi 1 stunda
+               *[other] Atlikušas { $remaining_hours } stundas
+            }
+        [1]
+            { $remaining_hours ->
+                [1] Atlikusi 1 diena un 1 stunda
+               *[other] Atlikusi 1 viena diena un { $remaining_hours } stundas
+                [0] Atlikusi 1 diena
+            }
+       *[other]
+            { $remaining_hours ->
+                [1] Atlikušas { $remaining_days } dienas un 1 stunda
+               *[other] Atlikušas { $remaining_days } dienas un { $remaining_hours } stundas
+                [0] Atlikušas { $remaining_days } dienas
+            }
+    }
 # This is a label displayed on top of a large number representing the number of days that the introductory pricing offer is still valid
 # There's not much room for this (about five characters), so this might need abbreviating.
 offer-countdown-timer-days = Dienas
