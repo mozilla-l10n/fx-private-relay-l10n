@@ -27,15 +27,15 @@ faq-question-missing-emails-answer-reason-delay = { -brand-name-relay } ziņojum
 #   $attrs (string) - specific attributes added to external links
 faq-question-missing-emails-answer-support-site-html = Ja rodas kāda no šīm problēmām, lūdzu, <a href="{ $url }" { $attrs }>apmeklējiet mūsu atbalsta vietni</a>.
 faq-question-use-cases-question-2 = Kad man vajadzētu izmantot { -brand-name-relay } e-pasta aizsegu?
-faq-question-use-cases-answer-part1-2 = Jūs varat izmantot { -brand-name-relay } epasta aizsegus lielākajā daļā vietu, kur izmantotu savu parasto epasta adresi. Mēs iesakām tās izmantot, reģistrējoties mārketinga/informatīviem epastiem, kuros, iespējams, vēlēsities kontrolēt, vai nākotnē saņemsiet epastus.
-faq-question-use-cases-answer-part2-2 = Neiesakām izmantot aizsegus, ja nepieciešams apstiprināt jūsu identitāti, kā arī ļoti svarīgai epasta sarakstei vai gadījumos, kad noteikti jāsaņem pielikumi. Piemēram, savu īsto epasta adresi ieteicams norādīt bankai, ārstam un advokātam, kā arī izmantojot to koncerta biļešu vai lidojuma iekāpšanas karšu saņemšanai.
-faq-question-2-question-2 = Kāpēc vietne nepieņem manu { -brand-name-relay } epasta masku?
+faq-question-use-cases-answer-part1-2 = Tu vari izmantot { -brand-name-relay } e-pasta aizsegus lielākajā daļā vietu, kur izmantotu savu parasto e-pasta adresi. Mēs iesakām tās izmantot, kad pieraksties tirgvedības/informatīviem e-pasta ziņojumiem, kuros varētu vēlēties pārvaldīt, vai nākotnē saņemt e-pasta ziņojumus.
+faq-question-use-cases-answer-part2-2 = Neiesakām izmantot aizsegus, ja nepieciešams apliecināt identitāti vai ļoti svarīgiem e-pasta ziņojumiem, vai gadījumos, kad jāsaņem pielikumi. Piemēram, Tu varētu gribēt kopīgot savu īsto e-pasta adresi ar savu banku, ārstu un advokātu, kā arī pasākumu vai lidojumu biļešu saņemšanai.
+faq-question-2-question-2 = Kāpēc vietne nepieņem manu { -brand-name-relay } e-pasta aizsegu?
 # Variables:
 #   $url (url) - https://addons.mozilla.org/firefox/addon/private-relay/
 #   $attrs (string) - specific attributes added to external links
-faq-question-2-answer-v4 = Dažas vietnes var nepieņemt epasta adreses, kas ietver apakšdomēnu (@subdomain.mozmail.com), un citas ir pārtraukušas pieņemt visas adreses, izņemot tās, kas ir no Gmail, Hotmail vai Yahoo kontiem.
+faq-question-2-answer-v4 = Dažas vietnes var nepieņemt e-pasta adreses, kas ietver apakšdomēnu (@subdomain.mozmail.com), un citas ir pārtraukušas pieņemt visas adreses, kas nav no Gmail, Hotmail vai Yahoo kontiem.
 faq-question-1-question = Kā ar mēstulēm?
-faq-question-1-answer-a-2 = Lai gan { -brand-name-relay } nefiltrē surogātpastu, mūsu epasta partneris Amazon SES bloķē surogātpastu un ļaunprogrammatūru. Ja { -brand-name-relay } pārsūta jums nevēlamus ziņojumus, { -brand-name-relay } iestatījumos varat bloķēt ziņojumus no aizsega, kas tos pārsūta.
+faq-question-1-answer-a-2 = Lai gan { -brand-name-relay } neatsijā mēstules, mūsu e-pasta partneris Amazon SES aiztur mēstules un ļaunatūru. Ja { -brand-name-relay } pārsūta nevēlamus ziņojumus, var atjaunināt { -brand-name-relay } iestatījumus, lai liegtu ziņojumus no aizsega, kas tos pārsūta.
 # Variables:
 #   $url (url) - https://addons.mozilla.org/firefox/addon/private-relay/
 #   $attrs (string) - specific attributes added to external links
