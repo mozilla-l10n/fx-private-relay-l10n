@@ -39,10 +39,10 @@ faq-question-1-answer-a-2 = Lai gan { -brand-name-relay } neatsijā mēstules, m
 # Variables:
 #   $url (url) - https://addons.mozilla.org/firefox/addon/private-relay/
 #   $attrs (string) - specific attributes added to external links
-faq-question-1-answer-b-2-html = Ja novērojat plašāku nevēlamu epastu problēmu no visām jūsu maskām, lūdzu, <a href="{ $url }" { $attrs }>ziņojiet mums par to</a>, lai mēs varētu apsvērt SES surogātpasta sliekšņu pielāgošanu šim pakalpojumam. Ja ziņosiet par tiem kā par surogātpastu, jūsu e-pasta pakalpojumu sniedzējs kā surogātpasta avotu, nevis sākotnējo sūtītāju, redzēs { -brand-name-relay }.
+faq-question-1-answer-b-2-html = Ja novēro plašākus sarežģījumus ar nevēlamu e-pastu no visiem savie aizsegiem, lūgums <a href="{ $url }" { $attrs }>ziņot par to mums</a>, lai mēs varētu apsvērt SES mēstuļu sliekšņu pielāgošanu šim pakalpojumam. Ja ziņosi par tiem kā par mēstulēm, e-pasta pakalpojuma sniedzējs redzēs { -brand-name-relay } kā mēstuļu avotu, nevis sākotnējo sūtītāju.
 faq-question-availability-question = Kur { -brand-name-relay } ir pieejams?
 faq-question-availability-answer-v4 = Bezmaksas { -brand-name-relay } ir pieejams lielākajā daļā valstu. { -brand-name-relay-premium } ir pieejams Austrijā, Bulgārijā, Beļģijā, Kanādā, Horvātijā, Kiprā, Čehijā, Dānijā, Igaunijā, Somijā, Francijā, Vācijā, Grieķijā, Ungārijā, Īrijā, Itālijā, Latvijā, Lietuvā, Luksemburgā, Malaizijā, Maltā, Nīderlandē, Jaunzēlandē, Polijā, Portugālē, Rumānijā, Singapūrā, Slovākijā, Slovēnijā, Spānijā, Zviedrijā, Šveicē, Apvienotajā Karalistē un Amerikas Savienotajās Valstīs.
-faq-question-4-question-2 = Vai varu atbildēt uz ziņojumiem, izmantojot savu { -brand-name-relay } epasta masku?
+faq-question-4-question-2 = Vai varu atbildēt uz ziņojumiem ar savu { -brand-name-relay } e-pasta aizsegu?
 faq-question-4-answer-v4 = { -brand-name-relay-premium } lietotāji var atbildēt uz pārsūtītu epastu 3 mēnešu laikā pēc tā saņemšanas. Ja, atbildot uz epastu, pievienojat kopiju vai slēpto kopiju, jūsu sākotnējā epasta adrese būs redzama adresātam un tiem, kuru dati ir kopēti epastā. Ja nevēlaties, lai tiktu parādīta jūsu sākotnējā epasta adrese, atbildot nepievienojiet kopijas vai slēptās kopijas.
 faq-question-subdomain-characters-question = Kādas rakstzīmes varu izmantot, lai izveidotu apakšdomēnu?
 faq-question-subdomain-characters-answer-v2 = Apakšdomēna izveidei var izmantot tikai mazos angļu valodas burtus, ciparus un defises.
