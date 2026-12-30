@@ -65,8 +65,8 @@ profile-stat-label-trackers-removed = Izsekotāji noņemti
 profile-stat-label-trackers-learn-more-part1 = Iespējojot izsekotāja noņemšanu, no jūsu pārsūtītajiem epastiem tiks noņemti parastie epasta izsekotāji.
 profile-stat-label-trackers-learn-more-part2-2 = Svarīgi: Izsekotāju noņemšana var izraisīt epasta ziņojuma nederīgu izskatu, jo izsekotāji bieži atrodas attēlos un saitēs.
 profile-filter-search-placeholder-2 = Meklēt aizsegus
-profile-filter-category-button-label = Filtrēt redzamos aizsegus
-profile-filter-category-button-tooltip = Filtrēt aizsegus pēc apakšdomēna un/vai tā, vai tie pašlaik bloķē ienākošos epastus
+profile-filter-category-button-label = Atsijāt redzamos aizsegus
+profile-filter-category-button-tooltip = Atsijāt aizsegus pēc apakšdomēna un/vai tā, vai tie pašlaik aiztur ienākošos e-pasta ziņojumus
 profile-filter-no-results = Atlasītajam neatbilst neviens aizsegs. <clear-button>Notīrīt visus atsijātājus.</clear-button>
 # Filter on Relay masks that are still active; i.e. that still forward received emails to your email address.
 profile-filter-category-option-active-masks = Aktīvie pārsūtīšanas aizsegi

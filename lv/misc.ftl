@@ -318,5 +318,5 @@ api-error-account-is-paused = Jūsu konta darbība ir apturēta.
 # Variables:
 #   $duplicate_address (string) - User-set email address that already exists
 api-error-duplicate-address = “{ $duplicate_address }” jau pastāv. Lūdzu, mēģiniet vēlreiz ar citu aizsega nosaukumu.
-api-error-address-not-editable = Jūs nevarat rediģēt esošu domēna adreses lauku.
+api-error-address-not-editable = Tu nevari labot esošu domēna adreses lauku.
 api-error-account-is-inactive = Jūsu konts nav aktīvs.
